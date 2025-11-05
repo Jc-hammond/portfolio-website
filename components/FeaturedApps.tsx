@@ -177,7 +177,7 @@ export default function FeaturedApps() {
                   </div>
 
                   <ul className="space-y-3 border-t border-white/10 pt-5">
-                    {app.highlights.map((feature: string, idx) => (
+                    {app.highlights.map((feature: string, idx: number) => (
                       <li key={idx} className="flex items-start gap-3 text-sm text-text-secondary">
                         <span className="h-5 w-5 rounded-full bg-white/10 flex items-center justify-center mt-0.5">
                           <svg
