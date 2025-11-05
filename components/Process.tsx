@@ -81,18 +81,18 @@ export default function Process() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.4 }}
-          className="mt-20 glass-strong rounded-[34px] p-8 md:p-12 border border-white/15 grid lg:grid-cols-[1fr_1.2fr] gap-10"
+          className="mt-20 glass-strong rounded-[34px] p-6 md:p-10 xl:p-12 border border-white/15 grid grid-cols-1 gap-8 xl:gap-12 lg:grid-cols-[1fr_1.2fr]"
         >
           <div className="space-y-4">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/15 text-xs uppercase tracking-[0.25em] text-text-tertiary">
               <span className="h-2 w-2 rounded-full bg-accent" />
               {processData.aiWorkflow.badge}
             </div>
-            <h3 className="text-2xl font-display text-white">{processData.aiWorkflow.heading}</h3>
-            <p className="text-text-secondary leading-relaxed">
+            <h3 className="text-xl md:text-2xl font-display text-white">{processData.aiWorkflow.heading}</h3>
+            <p className="text-sm md:text-base text-text-secondary leading-relaxed">
               {processData.aiWorkflow.description}
             </p>
-            <div className="flex flex-wrap gap-3">
+            <div className="flex flex-wrap gap-2.5 sm:gap-3">
               {processData.aiWorkflow.tags.map((tag) => (
                 <span key={tag} className="px-4 py-2 rounded-full border border-white/10 text-xs uppercase tracking-[0.25em] text-text-secondary">
                   {tag}
@@ -101,14 +101,14 @@ export default function Process() {
             </div>
           </div>
 
-          <div className="glass rounded-[28px] border border-white/10 p-6">
+          <div className="glass rounded-[28px] border border-white/10 p-5 sm:p-6">
             <div className="text-xs uppercase tracking-[0.35em] text-text-tertiary mb-4">{processData.aiWorkflow.promptLabel}</div>
-            <pre className="bg-black/50 border border-white/10 rounded-2xl p-6 text-sm font-mono text-text-secondary overflow-auto">
+            <pre className="bg-black/50 border border-white/10 rounded-2xl p-4 sm:p-6 text-xs sm:text-sm font-mono text-text-secondary whitespace-pre-wrap leading-relaxed">
 {processData.aiWorkflow.promptExample}
             </pre>
             <div className="mt-6 border-t border-white/10 pt-4">
               <p className="text-xs uppercase tracking-[0.3em] text-text-tertiary">{processData.aiWorkflow.guardrailsLabel}</p>
-              <p className="mt-3 text-sm text-text-secondary">
+              <p className="mt-3 text-sm text-text-secondary leading-relaxed">
                 {processData.aiWorkflow.guardrailsText}
               </p>
             </div>
