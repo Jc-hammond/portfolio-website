@@ -84,6 +84,7 @@ fragment PageContentParts on PageContent {
       name
       logo
       size
+      layer
       position
     }
   }

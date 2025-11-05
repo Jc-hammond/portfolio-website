@@ -312,6 +312,7 @@ type PageContentHeroTechLogos {
   name: String!
   logo: String!
   size: String
+  layer: String!
   position: String!
 }
 
@@ -454,6 +455,7 @@ input PageContentHeroTechLogosFilter {
   name: StringFilter
   logo: ImageFilter
   size: StringFilter
+  layer: StringFilter
   position: StringFilter
 }
 
@@ -927,6 +929,7 @@ input PageContentHeroTechLogosMutation {
   name: String
   logo: String
   size: String
+  layer: String
   position: String
 }
 

@@ -19,48 +19,63 @@ const trustLogos = pageContentData.hero.trustLogos;
 // Tech logos for floating cards
 const techLogos = pageContentData.hero.techLogos || [];
 
-// Position mapping for tech logos
+// Position mapping for tech logos - Redesigned for atmospheric composition
 const positionStyles: Record<string, string> = {
-  "main-left": "absolute left-0 bottom-0 w-[260px] device-shell floating",
-  "main-right": "absolute right-6 top-4 w-[230px] device-shell floating",
-  "floating-top-left": "absolute left-2 bottom-[360px] glass rounded-2xl p-4 border border-white/10",
-  "floating-top-center": "absolute left-[240px] top-0 glass rounded-2xl p-3 border border-white/10",
-  "floating-top-right": "absolute right-[260px] top-12 glass rounded-2xl p-4 border border-white/10",
-  "floating-bottom-left": "absolute left-8 bottom-[140px] glass rounded-2xl p-3 border border-white/10",
-  "floating-bottom-right": "absolute right-[-20px] bottom-[280px] glass rounded-2xl p-3 border border-white/10",
+  "main-left": "absolute left-12 bottom-16",
+  "main-right": "absolute right-12 top-16",
+  "floating-top-left": "absolute left-8 top-24",
+  "floating-top-center": "absolute left-1/2 -translate-x-1/2 top-8",
+  "floating-top-right": "absolute right-8 top-32",
+  "floating-mid-left": "absolute left-16 top-1/2 -translate-y-1/2",
+  "floating-mid-right": "absolute right-20 top-[45%]",
+  "floating-bottom-left": "absolute left-20 bottom-32",
+  "floating-bottom-right": "absolute right-16 bottom-24",
+  "floating-center-left": "absolute left-[15%] top-[35%]",
+  "floating-center-right": "absolute right-[15%] top-[60%]",
 };
 
-// Size mapping for tech logos
-const sizeClasses: Record<string, string> = {
-  small: "w-10 h-10",
-  medium: "w-12 h-12",
-  large: "w-24 h-24",
+// Size mapping for tech logos with padding
+const sizeClasses: Record<string, { container: string; logo: string; padding: string }> = {
+  xs: { container: "glass rounded-xl border border-white/10", logo: "w-8 h-8", padding: "p-2" },
+  small: { container: "glass rounded-2xl border border-white/10", logo: "w-12 h-12", padding: "p-3" },
+  medium: { container: "glass rounded-2xl border border-white/10", logo: "w-16 h-16", padding: "p-4" },
+  large: { container: "glass rounded-3xl border border-white/10", logo: "w-24 h-24", padding: "p-5" },
+  xl: { container: "glass rounded-3xl border border-white/10", logo: "w-28 h-28", padding: "p-6" },
 };
 
-// Animation variants for different positions
-const getAnimationProps = (position: string, index: number) => {
-  const isMainCard = position.startsWith("main-");
+// Opacity layers for depth
+const opacityLayers: Record<string, number> = {
+  background: 0.35,
+  midground: 0.55,
+  foreground: 0.75,
+};
 
-  if (isMainCard) {
-    return {
-      initial: { opacity: 0, x: position === "main-left" ? -40 : 40 },
-      animate: { opacity: 1, x: 0 },
-      transition: { duration: 0.8, delay: 0.5 + index * 0.1 },
-      style: { animationDelay: `${0.8 + index * 0.2}s` },
-    };
-  }
+// Animation variants for atmospheric floating - Slower and more organic
+const getAnimationProps = (layer: string, index: number) => {
+  // Stagger delays for wave-like motion
+  const delays = [0.2, 0.6, 1.0, 1.4, 1.8, 2.2, 2.6, 3.0];
+  const durations = [6.5, 7, 5.5, 6, 7.5, 6.5, 5.8, 6.8];
+  const movements = [-20, -16, -18, -22, -15, -19, -17, -21];
 
-  const delays = [0.8, 1.2, 0.5, 1.0, 1.5];
-  const durations = [4, 3.5, 4.2, 3.8, 4.5];
-  const movements = [-15, -12, -10, -18, -14];
+  // Opacity based on layer
+  const targetOpacity = opacityLayers[layer as keyof typeof opacityLayers] || opacityLayers.midground;
 
   return {
-    initial: { opacity: 0, y: 20 },
-    animate: { opacity: 0.7, y: [0, movements[index % movements.length], 0] },
+    initial: { opacity: 0, y: 30, scale: 0.9 },
+    animate: {
+      opacity: targetOpacity,
+      y: [0, movements[index % movements.length], 0],
+      scale: 1,
+    },
     transition: {
-      duration: durations[index % durations.length],
-      repeat: Infinity,
-      delay: delays[index % delays.length]
+      opacity: { duration: 1.2, delay: delays[index % delays.length] },
+      y: {
+        duration: durations[index % durations.length],
+        repeat: Infinity,
+        ease: "easeInOut",
+        delay: delays[index % delays.length],
+      },
+      scale: { duration: 0.8, delay: delays[index % delays.length] },
     },
   };
 };
@@ -166,38 +181,26 @@ export default function Hero() {
                 transition={{ duration: 0.6, delay: 0.4 }}
                 className="relative h-[520px]"
               >
-                {/* Dynamic Tech Logo Cards from CMS */}
+                {/* Atmospheric Tech Logo Cards - Layered glassmorphic design */}
                 {techLogos.map((tech: any, index: number) => {
-                  const animationProps = getAnimationProps(tech.position, index);
+                  const layer = tech.layer || "midground";
+                  const animationProps = getAnimationProps(layer, index);
                   const positionClass = positionStyles[tech.position] || positionStyles["floating-top-left"];
-                  const isMainCard = tech.position.startsWith("main-");
-                  const sizeClass = sizeClasses[tech.size || "medium"];
+                  const size = sizeClasses[tech.size || "medium"];
 
                   return (
                     <motion.div
                       key={`${tech.name}-${index}`}
                       {...animationProps}
-                      className={positionClass}
+                      className={`${positionClass} ${size.container} ${size.padding}`}
                     >
-                      {isMainCard ? (
-                        <div className="device-screen m-4 p-6 flex items-center justify-center">
-                          <Image
-                            src={tech.logo}
-                            alt={`${tech.name} logo`}
-                            width={200}
-                            height={200}
-                            className={sizeClass}
-                          />
-                        </div>
-                      ) : (
-                        <Image
-                          src={tech.logo}
-                          alt={`${tech.name} logo`}
-                          width={200}
-                          height={200}
-                          className={sizeClass}
-                        />
-                      )}
+                      <Image
+                        src={tech.logo}
+                        alt={`${tech.name} logo`}
+                        width={200}
+                        height={200}
+                        className={`${size.logo} object-contain`}
+                      />
                     </motion.div>
                   );
                 })}
