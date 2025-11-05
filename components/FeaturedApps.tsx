@@ -195,7 +195,7 @@ export default function FeaturedApps() {
                   </ul>
 
                   <div className="flex flex-wrap gap-2 pt-2">
-                    {app.tech.map((tech) => (
+                    {app.tech.map((tech: string) => (
                       <span
                         key={tech}
                         className="px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.2em] text-text-tertiary border border-white/10 rounded-full"
@@ -274,7 +274,7 @@ export default function FeaturedApps() {
               </div>
 
               <div className="grid md:grid-cols-3 gap-4">
-                {activeCaseStudy.metrics.map((metric) => (
+                {activeCaseStudy.metrics.map((metric: { label: string; value: string }) => (
                   <div key={metric.label} className="glass rounded-3xl p-5 border border-white/10">
                     <p className="text-xs uppercase tracking-[0.25em] text-text-tertiary">{metric.label}</p>
                     <p className="text-2xl font-display text-white mt-2">{metric.value}</p>
@@ -301,7 +301,7 @@ export default function FeaturedApps() {
               <div>
                 <h4 className="text-xs uppercase tracking-[0.3em] text-text-tertiary mb-4">Highlights</h4>
                 <ul className="space-y-3">
-                  {activeCaseStudy.highlights.map((highlight, idx) => (
+                  {activeCaseStudy.highlights.map((highlight: string, idx: number) => (
                     <li key={idx} className="flex items-start gap-3 text-sm text-text-secondary">
                       <span className="h-5 w-5 rounded-full bg-white/10 flex items-center justify-center mt-0.5">
                         <svg className="w-3 h-3 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -315,7 +315,7 @@ export default function FeaturedApps() {
               </div>
 
               <div className="flex flex-wrap gap-3">
-                {activeCaseStudy.tech.map((tech) => (
+                {activeCaseStudy.tech.map((tech: string) => (
                   <span
                     key={tech}
                     className="px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-[0.25em] border border-white/15 text-text-tertiary"
