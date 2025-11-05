@@ -14,7 +14,6 @@ const techCategories = [
       "CloudKit",
       "Swift Charts",
       "Combine",
-      "Core Animation",
     ],
   },
   {
@@ -25,7 +24,7 @@ const techCategories = [
   {
     title: "AI Tools",
     icon: "🤖",
-    technologies: ["Cursor", "Claude API", "GitHub Copilot", "ChatGPT", "OpenAI Codex"],
+    technologies: ["Cursor", "Claude API", "GitHub Copilot", "ChatGPT"],
     highlight: true,
   },
   {
@@ -42,19 +41,19 @@ const techCategories = [
 
 export default function TechStack() {
   return (
-    <section className="py-24 px-6 lg:px-8 relative">
+    <section className="py-32 px-6 lg:px-8 relative">
       <div className="max-w-7xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="text-center mb-16"
+          className="text-center mb-20"
         >
-          <h2 className="text-4xl md:text-5xl font-bold text-text-primary mb-4">
+          <h2 className="text-4xl md:text-6xl font-black text-text-primary mb-4 tracking-tight">
             Technologies & Tools
           </h2>
-          <p className="text-lg text-text-secondary max-w-2xl mx-auto">
+          <p className="text-lg text-text-secondary max-w-2xl mx-auto font-light">
             A modern tech stack optimized for building production-ready mobile applications
           </p>
         </motion.div>
@@ -69,12 +68,12 @@ export default function TechStack() {
               transition={{ duration: 0.5, delay: index * 0.1 }}
               className={`${
                 category.highlight
-                  ? "glass-strong border-2 border-accent-purple shadow-lg shadow-accent-purple/20"
-                  : "glass"
-              } rounded-2xl p-6 hover:scale-105 transition-all duration-300 relative`}
+                  ? "glass-strong border-2 border-white/20 subtle-glow"
+                  : "glass border border-white/5"
+              } rounded-3xl p-6 hover:border-white/20 transition-all duration-150 relative`}
             >
               {category.highlight && (
-                <div className="absolute -top-3 -right-3 w-8 h-8 bg-gradient-to-br from-accent-purple to-accent-blue rounded-full flex items-center justify-center shadow-lg">
+                <div className="absolute -top-3 -right-3 w-7 h-7 bg-white rounded-full flex items-center justify-center border border-white">
                   <span className="text-xs">✨</span>
                 </div>
               )}
@@ -88,7 +87,7 @@ export default function TechStack() {
                 {category.technologies.map((tech, techIndex) => (
                   <span
                     key={techIndex}
-                    className="px-3 py-1.5 text-sm bg-white/5 hover:bg-white/10 text-text-secondary rounded-lg border border-white/10 transition-colors duration-200"
+                    className="px-3 py-1.5 text-sm bg-white/5 hover:bg-white/10 text-text-secondary rounded-lg border border-white/5 transition-colors duration-150"
                   >
                     {tech}
                   </span>

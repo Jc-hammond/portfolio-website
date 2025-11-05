@@ -6,11 +6,9 @@ import Link from "next/link";
 export default function Hero() {
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
-      {/* Animated gradient background */}
+      {/* Subtle background glow */}
       <div className="absolute inset-0 bg-bg-primary">
-        <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-accent-purple/30 rounded-full blur-[128px] animate-pulse"></div>
-        <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-accent-blue/30 rounded-full blur-[128px] animate-pulse" style={{ animationDelay: '1s' }}></div>
-        <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-accent-green/20 rounded-full blur-[128px] animate-pulse" style={{ animationDelay: '2s' }}></div>
+        <div className="absolute top-1/3 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-white/5 rounded-full blur-[120px]"></div>
       </div>
 
       {/* Content */}
@@ -20,12 +18,12 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
         >
-          <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold mb-6 tracking-tight">
-            <span className="block text-text-primary mb-2">Connor Hammond</span>
-            <span className="gradient-text">AI-Enhanced iOS Developer</span>
+          <h1 className="text-5xl md:text-7xl lg:text-8xl font-black mb-6 tracking-tighter leading-none">
+            <span className="block text-text-primary mb-3">Connor Hammond</span>
+            <span className="text-text-primary glow-text">iOS Developer</span>
           </h1>
 
-          <p className="text-lg md:text-xl text-text-secondary max-w-3xl mx-auto mb-4 leading-relaxed">
+          <p className="text-lg md:text-xl text-text-secondary max-w-3xl mx-auto mb-6 leading-relaxed font-light">
             Building production apps with SwiftUI, React Native, and AI-powered workflows
           </p>
 
@@ -33,12 +31,12 @@ export default function Hero() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.5, delay: 0.6 }}
-            className="flex flex-wrap items-center justify-center gap-3 text-sm text-text-tertiary mb-12"
+            className="flex flex-wrap items-center justify-center gap-3 text-sm text-text-tertiary mb-14"
           >
-            <span className="px-4 py-2 glass rounded-full">5 Production Apps</span>
+            <span className="px-4 py-2 glass rounded-full">4 Production Apps</span>
             <span className="px-4 py-2 glass rounded-full">SwiftUI</span>
             <span className="px-4 py-2 glass rounded-full">React Native</span>
-            <span className="px-4 py-2 glass rounded-full">AI-Powered Workflow</span>
+            <span className="px-4 py-2 glass rounded-full">AI-Enhanced</span>
           </motion.div>
 
           <motion.div
@@ -49,13 +47,13 @@ export default function Hero() {
           >
             <Link
               href="#apps"
-              className="px-8 py-4 rounded-xl bg-gradient-to-r from-accent-purple to-accent-blue text-white font-medium hover:shadow-2xl hover:shadow-accent-purple/50 transition-all duration-300 hover:scale-105 w-full sm:w-auto text-center"
+              className="px-8 py-4 rounded-xl bg-white text-black font-medium hover:bg-white/90 transition-all duration-150 hover:scale-[1.02] w-full sm:w-auto text-center border border-white"
             >
-              View My Work
+              View Work
             </Link>
             <Link
               href="#contact"
-              className="px-8 py-4 rounded-xl glass-strong text-text-primary font-medium hover:bg-white/10 transition-all duration-300 hover:scale-105 w-full sm:w-auto text-center"
+              className="px-8 py-4 rounded-xl glass-strong text-text-primary font-medium hover:bg-white/10 transition-all duration-150 hover:scale-[1.02] w-full sm:w-auto text-center border border-white/20"
             >
               Get In Touch
             </Link>
@@ -66,11 +64,11 @@ export default function Hero() {
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
-          transition={{ duration: 0.5, delay: 1.2, repeat: Infinity, repeatType: "reverse" }}
+          transition={{ duration: 0.5, delay: 1.2, repeat: Infinity, repeatType: "reverse", repeatDelay: 0.5 }}
           className="absolute bottom-12 left-1/2 transform -translate-x-1/2"
         >
           <svg
-            className="w-6 h-6 text-text-tertiary"
+            className="w-5 h-5 text-text-muted"
             fill="none"
             stroke="currentColor"
             viewBox="0 0 24 24"
@@ -78,7 +76,7 @@ export default function Hero() {
             <path
               strokeLinecap="round"
               strokeLinejoin="round"
-              strokeWidth={2}
+              strokeWidth={1.5}
               d="M19 14l-7 7m0 0l-7-7m7 7V3"
             />
           </svg>

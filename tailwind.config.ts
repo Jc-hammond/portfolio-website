@@ -10,17 +10,16 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        'bg-primary': '#0a0a0a',
-        'bg-secondary': '#111111',
-        'bg-tertiary': '#18181b',
-        'accent-purple': '#7c3aed',
-        'accent-blue': '#3b82f6',
-        'accent-green': '#10b981',
-        'text-primary': '#f9fafb',
-        'text-secondary': '#9ca3af',
-        'text-tertiary': '#6b7280',
-        'border-primary': '#1f2937',
-        'border-light': '#374151',
+        'bg-primary': '#000000',
+        'bg-secondary': '#0a0a0a',
+        'bg-tertiary': '#111111',
+        'text-primary': '#ffffff',
+        'text-secondary': '#e5e5e5',
+        'text-tertiary': '#a3a3a3',
+        'text-muted': '#737373',
+        'border-primary': '#262626',
+        'border-secondary': '#1a1a1a',
+        'accent': '#ffffff',
       },
       backgroundImage: {
         'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
