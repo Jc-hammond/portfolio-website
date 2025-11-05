@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import Link from "next/link";
+import Image from "next/image";
 import pageContentData from "@/content/page-content.json";
 import statsData from "@/content/stats.json";
 import settingsData from "@/content/settings.json";
@@ -14,6 +15,55 @@ const stats = statsData.hero.map((stat) => ({
 }));
 
 const trustLogos = pageContentData.hero.trustLogos;
+
+// Tech logos for floating cards
+const techLogos = pageContentData.hero.techLogos || [];
+
+// Position mapping for tech logos
+const positionStyles: Record<string, string> = {
+  "main-left": "absolute left-0 bottom-0 w-[260px] device-shell floating",
+  "main-right": "absolute right-6 top-4 w-[230px] device-shell floating",
+  "floating-top-left": "absolute left-2 bottom-[360px] glass rounded-2xl p-4 border border-white/10",
+  "floating-top-center": "absolute left-[240px] top-0 glass rounded-2xl p-3 border border-white/10",
+  "floating-top-right": "absolute right-[260px] top-12 glass rounded-2xl p-4 border border-white/10",
+  "floating-bottom-left": "absolute left-8 bottom-[140px] glass rounded-2xl p-3 border border-white/10",
+  "floating-bottom-right": "absolute right-[-20px] bottom-[280px] glass rounded-2xl p-3 border border-white/10",
+};
+
+// Size mapping for tech logos
+const sizeClasses: Record<string, string> = {
+  small: "w-10 h-10",
+  medium: "w-12 h-12",
+  large: "w-24 h-24",
+};
+
+// Animation variants for different positions
+const getAnimationProps = (position: string, index: number) => {
+  const isMainCard = position.startsWith("main-");
+
+  if (isMainCard) {
+    return {
+      initial: { opacity: 0, x: position === "main-left" ? -40 : 40 },
+      animate: { opacity: 1, x: 0 },
+      transition: { duration: 0.8, delay: 0.5 + index * 0.1 },
+      style: { animationDelay: `${0.8 + index * 0.2}s` },
+    };
+  }
+
+  const delays = [0.8, 1.2, 0.5, 1.0, 1.5];
+  const durations = [4, 3.5, 4.2, 3.8, 4.5];
+  const movements = [-15, -12, -10, -18, -14];
+
+  return {
+    initial: { opacity: 0, y: 20 },
+    animate: { opacity: 0.7, y: [0, movements[index % movements.length], 0] },
+    transition: {
+      duration: durations[index % durations.length],
+      repeat: Infinity,
+      delay: delays[index % delays.length]
+    },
+  };
+};
 
 export default function Hero() {
   return (
@@ -116,46 +166,41 @@ export default function Hero() {
                 transition={{ duration: 0.6, delay: 0.4 }}
                 className="relative h-[520px]"
               >
-                <motion.div
-                  initial={{ opacity: 0, x: 40 }}
-                  animate={{ opacity: 1, x: 0 }}
-                  transition={{ duration: 0.8, delay: 0.6 }}
-                  className="absolute right-6 top-4 w-[230px] device-shell floating"
-                >
-                  <div className="device-screen m-4 p-6 space-y-4">
-                    <div className="h-12 rounded-2xl gradient-sheen" />
-                    <div className="h-4 rounded-full bg-white/10 w-3/4" />
-                    <div className="h-4 rounded-full bg-white/10 w-5/6" />
-                    <div className="grid grid-cols-2 gap-3 pt-4 border-t border-white/10">
-                      <div className="h-16 rounded-2xl bg-white/5" />
-                      <div className="h-16 rounded-2xl bg-white/5" />
-                    </div>
-                  </div>
-                </motion.div>
+                {/* Dynamic Tech Logo Cards from CMS */}
+                {techLogos.map((tech: any, index: number) => {
+                  const animationProps = getAnimationProps(tech.position, index);
+                  const positionClass = positionStyles[tech.position] || positionStyles["floating-top-left"];
+                  const isMainCard = tech.position.startsWith("main-");
+                  const sizeClass = sizeClasses[tech.size || "medium"];
 
-                <motion.div
-                  initial={{ opacity: 0, x: -40 }}
-                  animate={{ opacity: 1, x: 0 }}
-                  transition={{ duration: 0.8, delay: 0.5 }}
-                  className="absolute left-0 bottom-0 w-[260px] device-shell floating"
-                  style={{ animationDelay: "0.8s" }}
-                >
-                  <div className="device-screen m-4 p-6 space-y-5">
-                    <div className="flex items-center gap-3">
-                      <span className="h-10 w-10 rounded-full bg-accent/60" />
-                      <div>
-                        <div className="h-3 w-24 bg-white/15 rounded-full" />
-                        <div className="h-3 w-16 bg-white/10 rounded-full mt-1" />
-                      </div>
-                    </div>
-                    <div className="h-[140px] rounded-3xl bg-white/5" />
-                    <div className="space-y-2">
-                      <div className="h-3 w-full bg-white/10 rounded-full" />
-                      <div className="h-3 w-5/6 bg-white/10 rounded-full" />
-                      <div className="h-3 w-2/3 bg-white/10 rounded-full" />
-                    </div>
-                  </div>
-                </motion.div>
+                  return (
+                    <motion.div
+                      key={`${tech.name}-${index}`}
+                      {...animationProps}
+                      className={positionClass}
+                    >
+                      {isMainCard ? (
+                        <div className="device-screen m-4 p-6 flex items-center justify-center">
+                          <Image
+                            src={tech.logo}
+                            alt={`${tech.name} logo`}
+                            width={200}
+                            height={200}
+                            className={sizeClass}
+                          />
+                        </div>
+                      ) : (
+                        <Image
+                          src={tech.logo}
+                          alt={`${tech.name} logo`}
+                          width={200}
+                          height={200}
+                          className={sizeClass}
+                        />
+                      )}
+                    </motion.div>
+                  );
+                })}
 
                 <motion.div
                   initial={{ opacity: 0, y: 30 }}

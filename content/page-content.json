@@ -13,7 +13,8 @@
       "badge": "In Flight",
       "title": "CxAlloy",
       "description": "Delivering iOS 26 features with SwiftUI, UIKit and SQLite."
-    }
+    },
+    "techLogos": []
   },
   "about": {
     "sectionLabel": "About",

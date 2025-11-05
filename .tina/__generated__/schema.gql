@@ -308,6 +308,13 @@ type PageContentHeroFloatingCard {
   description: String
 }
 
+type PageContentHeroTechLogos {
+  name: String!
+  logo: String!
+  size: String
+  position: String!
+}
+
 type PageContentHero {
   badge: String
   heading: String
@@ -315,6 +322,7 @@ type PageContentHero {
   trustLabel: String
   trustLogos: [String]
   floatingCard: PageContentHeroFloatingCard
+  techLogos: [PageContentHeroTechLogos]
 }
 
 type PageContentAboutProfile {
@@ -442,6 +450,13 @@ input PageContentHeroFloatingCardFilter {
   description: StringFilter
 }
 
+input PageContentHeroTechLogosFilter {
+  name: StringFilter
+  logo: ImageFilter
+  size: StringFilter
+  position: StringFilter
+}
+
 input PageContentHeroFilter {
   badge: StringFilter
   heading: StringFilter
@@ -449,6 +464,7 @@ input PageContentHeroFilter {
   trustLabel: StringFilter
   trustLogos: StringFilter
   floatingCard: PageContentHeroFloatingCardFilter
+  techLogos: PageContentHeroTechLogosFilter
 }
 
 input PageContentAboutProfileFilter {
@@ -907,6 +923,13 @@ input PageContentHeroFloatingCardMutation {
   description: String
 }
 
+input PageContentHeroTechLogosMutation {
+  name: String
+  logo: String
+  size: String
+  position: String
+}
+
 input PageContentHeroMutation {
   badge: String
   heading: String
@@ -914,6 +937,7 @@ input PageContentHeroMutation {
   trustLabel: String
   trustLogos: [String]
   floatingCard: PageContentHeroFloatingCardMutation
+  techLogos: [PageContentHeroTechLogosMutation]
 }
 
 input PageContentAboutProfileMutation {

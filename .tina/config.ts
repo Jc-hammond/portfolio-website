@@ -468,6 +468,22 @@ export default defineConfig({
                   { type: "string", name: "description", label: "Description", ui: { component: "textarea" } },
                 ],
               },
+              {
+                type: "object",
+                name: "techLogos",
+                label: "Tech Logos",
+                description: "Floating tech logo cards displayed in the hero section background",
+                list: true,
+                ui: {
+                  itemProps: (item) => ({ label: item?.name || "New Tech Logo" }),
+                },
+                fields: [
+                  { type: "string", name: "name", label: "Technology Name", required: true, description: "e.g., Swift, React Native" },
+                  { type: "image", name: "logo", label: "Logo Image", required: true, description: "Upload a PNG logo (recommended: 200×200px or larger, transparent background)" },
+                  { type: "string", name: "size", label: "Size", options: ["small", "medium", "large"], description: "Display size of the logo card" },
+                  { type: "string", name: "position", label: "Position", required: true, options: ["main-left", "main-right", "floating-top-left", "floating-top-center", "floating-top-right", "floating-bottom-left", "floating-bottom-right"], description: "Where to display this logo" },
+                ],
+              },
             ],
           },
           {
