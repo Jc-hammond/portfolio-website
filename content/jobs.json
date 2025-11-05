@@ -1,0 +1,34 @@
+{
+  "jobs": [
+    {
+      "year": "2025",
+      "title": "iOS Developer",
+      "org": "CxAlloy",
+      "description": "Shipping SwiftUI field workflows, Liquid Glass visual updates, and SQLite-backed offline support for inspectors."
+    },
+    {
+      "year": "2025–Present",
+      "title": "AI Advisor & Automations Expert",
+      "org": "HMND Studios",
+      "description": "Coaching founders through AI opportunity audits and building Make.com + n8n automations that remove repetitive ops work."
+    },
+    {
+      "year": "2024",
+      "title": "iOS Developer",
+      "org": "MoorVision (UVision App)",
+      "description": "Migrated legacy UIKit screens to SwiftUI, introduced Swift Concurrency, and integrated Appwrite for auth and realtime sync."
+    },
+    {
+      "year": "2024",
+      "title": "Mobile App Developer",
+      "org": "Grid Elevated",
+      "description": "Delivered IntelliCharge for iOS with SwiftUI and Skip, collaborating across design and hardware to streamline EV charging."
+    },
+    {
+      "year": "2021–2023",
+      "title": "Mobile Software Engineer",
+      "org": "808 Partners",
+      "description": "Led Muunifi, LBH, and Tether releases with React Native, offline-first caching, and Stripe-powered subscriptions."
+    }
+  ]
+}

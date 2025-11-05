@@ -1,0 +1,30 @@
+{
+  "resumePath": "/uploads/Connor Hammond Resume.pdf",
+  "email": "connor@hmndstudios.com",
+  "availability": "Available for fractional iOS work and AI and app advisory",
+  "brand": {
+    "name": "Connor Hammond",
+    "initials": "CH",
+    "profileImage": "/uploads/profile/iOSPic.png"
+  },
+  "social": {
+    "linkedinUrl": "https://www.linkedin.com/in/connor-hammond-ios/",
+    "communityUrl": "https://www.skool.com/app-launch-club",
+    "calUrl": "https://cal.com/connor-hammond/intro"
+  },
+  "companyNames": [
+    "CxAlloy",
+    "HMND Studios",
+    "MoorVision",
+    "Grid Elevated",
+    "808 Partners"
+  ],
+  "cta": {
+    "primary": "View Case Studies",
+    "secondary": "Book A Call",
+    "contact": "Let's Build Together",
+    "email": "Email Me",
+    "downloadResume": "Download Résumé",
+    "getInTouch": "Get In Touch"
+  }
+}

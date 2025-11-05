@@ -1,0 +1,71 @@
+{
+  "sectionLabel": "Toolset",
+  "sectionHeading": "Built on a modern stack tuned for velocity and reliability.",
+  "sectionSubheading": "Systems thinking meets pragmatic implementation. Every tool earns its place by accelerating shipping or guaranteeing stability.",
+  "categories": [
+    {
+      "icon": "📱",
+      "title": "Native iOS",
+      "description": "SwiftUI-first with UIKit, SwiftData, and Core Data where they unlock performance or platform parity.",
+      "technologies": [
+        "Swift",
+        "SwiftUI",
+        "UIKit",
+        "Core Data",
+        "SwiftData",
+        "CloudKit",
+        "Swift Charts"
+      ]
+    },
+    {
+      "icon": "🌐",
+      "title": "Cross-Platform",
+      "description": "React Native, Skip, and TypeScript to keep iOS and Android launches on the same roadmap.",
+      "technologies": [
+        "React Native",
+        "TypeScript",
+        "Expo",
+        "Skip"
+      ]
+    },
+    {
+      "icon": "🤖",
+      "title": "AI Workflow",
+      "description": "Pair programming and analysis workflows accelerate shipping while keeping code reviews sharp.",
+      "technologies": [
+        "Cursor",
+        "Claude",
+        "Codex",
+        "n8n"
+      ],
+      "badge": "AI"
+    },
+    {
+      "icon": "⚙️",
+      "title": "Services & Infra",
+      "description": "Reliable services powering auth, data sync, subscriptions, and automation hooks.",
+      "technologies": [
+        "Supabase",
+        "Firebase",
+        "SQLite",
+        "REST APIs",
+        "RevenueCat",
+        "Stripe",
+        "Superwall"
+      ]
+    },
+    {
+      "icon": "🎨",
+      "title": "Design & Tools",
+      "description": "Tooling that keeps collaboration fluid from concept to release.",
+      "technologies": [
+        "Figma",
+        "Xcode",
+        "TestFlight",
+        "App Store Connect",
+        "Slack",
+        "Jira"
+      ]
+    }
+  ]
+}

@@ -1,34 +1,37 @@
+import settingsData from "@/content/settings.json";
+import pageContentData from "@/content/page-content.json";
+
 export default function Footer() {
   return (
     <footer className="py-12 px-6 lg:px-8 border-t border-white/10">
       <div className="max-w-7xl mx-auto">
         <div className="flex flex-col md:flex-row justify-between items-center gap-4">
-          <div className="text-text-tertiary text-sm">
-            © {new Date().getFullYear()} Connor Hammond. All rights reserved.
+          <div className="text-text-tertiary text-sm uppercase tracking-[0.3em]">
+            © {new Date().getFullYear()} {settingsData.brand.name} — {pageContentData.footer.copyrightText}
           </div>
 
-          <div className="flex items-center gap-6 text-sm">
+          <div className="flex items-center gap-6 text-sm uppercase tracking-[0.25em]">
             <a
-              href="mailto:connor@hmndstudios.com"
-              className="text-text-tertiary hover:text-text-primary transition-colors"
+              href={`mailto:${settingsData.email}`}
+              className="text-text-tertiary hover:text-white transition-colors"
             >
-              Email
+              {pageContentData.footer.links[0].name}
             </a>
             <a
-              href="https://www.linkedin.com/in/connor-hammond-ios/"
+              href={settingsData.social.linkedinUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-text-tertiary hover:text-text-primary transition-colors"
+              className="text-text-tertiary hover:text-white transition-colors"
             >
-              LinkedIn
+              {pageContentData.footer.links[1].name}
             </a>
             <a
-              href="https://www.skool.com/app-launch-club"
+              href={settingsData.social.communityUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-text-tertiary hover:text-text-primary transition-colors"
+              className="text-text-tertiary hover:text-white transition-colors"
             >
-              Community
+              {pageContentData.footer.links[2].name}
             </a>
           </div>
         </div>

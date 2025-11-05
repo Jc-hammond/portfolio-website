@@ -1,0 +1,36 @@
+{
+  "hero": [
+    {
+      "label": "Production Apps Shipped",
+      "value": null,
+      "note": "Leave value as null to auto-calculate from total apps count"
+    },
+    {
+      "label": "Years Building iOS",
+      "value": "4+"
+    },
+    {
+      "label": "Cross-Platform Launches",
+      "value": "3"
+    }
+  ],
+  "statsBand": [
+    {
+      "label": "Product teams partnered with",
+      "value": "5"
+    },
+    {
+      "label": "Apps shipped to the App Store",
+      "value": null,
+      "note": "Leave value as null to auto-calculate iOS apps count"
+    },
+    {
+      "label": "Years building mobile software",
+      "value": "4+"
+    },
+    {
+      "label": "Cross-platform releases supported",
+      "value": "3"
+    }
+  ]
+}

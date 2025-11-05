@@ -1,0 +1,128 @@
+{
+  "apps": [
+    {
+      "id": "rewire",
+      "name": "Rewire",
+      "tagline": "Sinclair Method companion for streak accountability and recovery insights.",
+      "summary": "Built for The Sinclair Method community to log medication, track drink commitments, and visualize progress with approachable data.",
+      "categories": [
+        "Health"
+      ],
+      "platform": "iOS",
+      "focus": "SwiftUI",
+      "imageColors": {
+        "start": "#241313",
+        "end": "#ff6b6b"
+      },
+      "logo": "/uploads/apps/RewireIcon.jpg",
+      "screenshot": "/uploads/apps/ReWireOver.png",
+      "tech": [
+        "Swift",
+        "SwiftUI",
+        "Core Data",
+        "CloudKit",
+        "RevenueCat"
+      ],
+      "highlights": [
+        "Progress dashboards that surface weekly, monthly, and yearly streaks.",
+        "Offline-first architecture with Core Data models synced via CloudKit.",
+        "Subscription unlocks and paywall flows implemented with RevenueCat."
+      ],
+      "problem": "TSM members lacked a single space to log commitments, medication, and outcomes while staying accountable to recovery goals.",
+      "approach": "Designed a modular SwiftUI architecture with reusable Core Data models and CloudKit sync to protect sensitive health data.",
+      "result": "Launched on the App Store with a polished tracking workflow tailored to the Sinclair community."
+    },
+    {
+      "id": "rose",
+      "name": "ROSE",
+      "tagline": "Socially-charged strength training platform for competitive lifters.",
+      "summary": "Partnered with the founding team to ship advanced workout logging, community leaderboards, and analytics that keep lifters engaged.",
+      "categories": [
+        "Fitness"
+      ],
+      "platform": "iOS & Android",
+      "focus": "SwiftUI",
+      "imageColors": {
+        "start": "#2a130a",
+        "end": "#ff915e"
+      },
+      "logo": "/uploads/apps/RoseLogo.png",
+      "screenshot": "/uploads/apps/RoseOver.png",
+      "tech": [
+        "Swift",
+        "SwiftUI",
+        "Swift Charts",
+        "Superwall"
+      ],
+      "highlights": [
+        "Live check-ins, stories, and regional leaderboards to keep the community active.",
+        "Advanced workout builder supporting tempo work, supersets, and progressions.",
+        "Swift Charts visuals that translate raw data into clear performance insights."
+      ],
+      "problem": "Competitive lifters needed an app that balanced advanced programming, community accountability, and actionable analytics.",
+      "approach": "Worked with coaches to design modular workout templates, then implemented them with SwiftUI and native charting.",
+      "result": "Delivered a feature-rich beta that felt native on both platforms while maintaining a single Swift-first codebase."
+    },
+    {
+      "id": "muunifi",
+      "name": "Muunifi",
+      "tagline": "Investment knowledge platform with contributor rewards, portfolios, and social connections.",
+      "summary": "Shipped the Muunifi mobile apps end-to-end, enabling creators to share strategies, monetize insights, and stay productive.",
+      "categories": [
+        "Fintech"
+      ],
+      "platform": "iOS & Android",
+      "focus": "React Native",
+      "imageColors": {
+        "start": "#221510",
+        "end": "#f6c945"
+      },
+      "logo": "/uploads/apps/MuunifiIcon.jpg",
+      "screenshot": "/uploads/apps/MuunifiOver.png",
+      "tech": [
+        "TypeScript",
+        "React Native",
+        "Stripe",
+        "REST APIs"
+      ],
+      "highlights": [
+        "Tokenized rewards system that recognizes top contributors.",
+        "Rich strategy library with annotations, filtering, and history.",
+        "Stripe-powered subscriptions and payouts with localized pricing."
+      ],
+      "problem": "Finance creators lacked a trustworthy way to package knowledge, monetize insights, and keep users engaged on the go.",
+      "approach": "Designed a clear UX backed by performant React Native screens and implemented resilient offline caching with background sync.",
+      "result": "Published on the App Store and Google Play with a stable offline experience that keeps users productive in low-connectivity moments."
+    },
+    {
+      "id": "lbh",
+      "name": "LBH Skincare",
+      "tagline": "Interactive product education for clinical skincare teams.",
+      "summary": "Partnered with LBH to deliver a guided education and ordering companion that helps dermatologists learn, recommend, and purchase confidently.",
+      "categories": [
+        "Health"
+      ],
+      "platform": "iOS & Android",
+      "focus": "React Native",
+      "imageColors": {
+        "start": "#1a1f1c",
+        "end": "#3dd6a0"
+      },
+      "logo": "/uploads/apps/LBHIcon.png",
+      "screenshot": "/uploads/apps/LBHOver.png",
+      "tech": [
+        "TypeScript",
+        "React Native",
+        "Stripe"
+      ],
+      "highlights": [
+        "Immersive product walkthroughs with video, case studies, and gated content.",
+        "Personalized bundles tailored to clinician preferences and outcomes.",
+        "Stripe-powered ordering experiences aligned with inventory and fulfillment."
+      ],
+      "problem": "LBH needed a polished way to educate clinicians on a growing skincare line while making reorders effortless.",
+      "approach": "Designed the look and feel in Figma, then implemented with React Native and a component library shared across platforms.",
+      "result": "Delivered a premium, cross-platform experience that mirrors LBH's brand and accelerates education-to-purchase workflows."
+    }
+  ]
+}

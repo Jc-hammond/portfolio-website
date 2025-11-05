@@ -1,0 +1,247 @@
+fragment AppParts on App {
+  __typename
+  apps {
+    __typename
+    id
+    name
+    tagline
+    summary
+    categories
+    platform
+    focus
+    imageColors {
+      __typename
+      start
+      end
+    }
+    logo
+    screenshot
+    tech
+    highlights
+    problem
+    approach
+    result
+  }
+}
+
+fragment JobParts on Job {
+  __typename
+  jobs {
+    __typename
+    year
+    title
+    org
+    description
+  }
+}
+
+fragment SettingsParts on Settings {
+  __typename
+  resumePath
+  email
+  availability
+  brand {
+    __typename
+    name
+    initials
+    profileImage
+  }
+  social {
+    __typename
+    linkedinUrl
+    communityUrl
+    calUrl
+  }
+  companyNames
+  cta {
+    __typename
+    primary
+    secondary
+    contact
+    email
+    downloadResume
+    getInTouch
+  }
+}
+
+fragment PageContentParts on PageContent {
+  __typename
+  hero {
+    __typename
+    badge
+    heading
+    subheading
+    trustLabel
+    trustLogos
+    floatingCard {
+      __typename
+      badge
+      title
+      description
+    }
+  }
+  about {
+    __typename
+    sectionLabel
+    sectionHeading
+    profile {
+      __typename
+      title
+      location
+    }
+    bio {
+      __typename
+      paragraph1
+      paragraph2
+    }
+    operatingPrinciples {
+      __typename
+      label
+      items
+    }
+    education {
+      __typename
+      label
+      items {
+        __typename
+        school
+        degree
+        year
+      }
+    }
+    cards {
+      __typename
+      title
+      description
+      tags
+    }
+  }
+  contact {
+    __typename
+    sectionLabel
+    sectionHeading
+    sectionSubheading
+    availabilityStatus {
+      __typename
+      status
+      description
+      responseTime
+    }
+    contactLinks {
+      __typename
+      name
+      description
+      label
+    }
+    bottomCard {
+      __typename
+      heading
+      description
+    }
+  }
+  navigation {
+    __typename
+    navItems {
+      __typename
+      name
+      href
+    }
+  }
+  footer {
+    __typename
+    copyrightText
+    links {
+      __typename
+      name
+    }
+  }
+  sections {
+    __typename
+    featuredApps {
+      __typename
+      label
+      heading
+      subheading
+    }
+    careerTimeline {
+      __typename
+      label
+      heading
+    }
+    statsBand {
+      __typename
+      label
+    }
+  }
+}
+
+fragment StatsParts on Stats {
+  __typename
+  hero {
+    __typename
+    label
+    value
+    note
+  }
+  statsBand {
+    __typename
+    label
+    value
+    note
+  }
+}
+
+fragment ProcessParts on Process {
+  __typename
+  sectionLabel
+  sectionHeading
+  steps {
+    __typename
+    number
+    title
+    description
+    tools
+    deliverable
+    highlight
+  }
+  aiWorkflow {
+    __typename
+    badge
+    heading
+    description
+    tags
+    promptLabel
+    promptExample
+    guardrailsLabel
+    guardrailsText
+  }
+}
+
+fragment TechStackParts on TechStack {
+  __typename
+  sectionLabel
+  sectionHeading
+  sectionSubheading
+  categories {
+    __typename
+    icon
+    title
+    description
+    technologies
+    badge
+  }
+}
+
+fragment TestimonialsParts on Testimonials {
+  __typename
+  sectionLabel
+  sectionHeading
+  testimonials {
+    __typename
+    name
+    title
+    company
+    avatar
+    quote
+  }
+}

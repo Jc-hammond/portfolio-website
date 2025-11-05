@@ -1,0 +1,77 @@
+{
+  "sectionLabel": "Methodology",
+  "sectionHeading": "A playbook that blends product strategy, design systems, and AI acceleration.",
+  "steps": [
+    {
+      "number": "01",
+      "title": "Discovery",
+      "description": "Frame the problem, align on outcomes, and map success metrics with stakeholders.",
+      "tools": [
+        "Figma",
+        "Notes",
+        "User calls"
+      ],
+      "deliverable": "Experience brief & KPI snapshot"
+    },
+    {
+      "number": "02",
+      "title": "Design Systems",
+      "description": "Craft modular UI foundations and prototypes that make shipping fast and consistent.",
+      "tools": [
+        "Figma",
+        "SF Symbols",
+        "AI assisted design"
+      ],
+      "deliverable": "Interactive prototype & component kit"
+    },
+    {
+      "number": "03",
+      "title": "AI-Accelerated Build",
+      "description": "Ship SwiftUI/React Native features with AI pair programming, guardrails, and reviews.",
+      "tools": [
+        "Codex",
+        "Claude Code",
+        "Cursor"
+      ],
+      "deliverable": "Production-ready builds & PRs",
+      "highlight": true
+    },
+    {
+      "number": "04",
+      "title": "Validation",
+      "description": "Run automated tests, TestFlight betas, and analytics passes to prove the feature.",
+      "tools": [
+        "AI",
+        "TestFlight",
+        "Xcode Cloud",
+        "Expo"
+      ],
+      "deliverable": "QA scorecard & rollout plan"
+    },
+    {
+      "number": "05",
+      "title": "Launch & Measure",
+      "description": "Ship, monitor, and iterate with retention dashboards and AI-generated insights.",
+      "tools": [
+        "App Store Connect",
+        "RevenueCat/Superwall",
+        "Mixpanel"
+      ],
+      "deliverable": "Launch report & iteration backlog"
+    }
+  ],
+  "aiWorkflow": {
+    "badge": "Signature workflow",
+    "heading": "AI-assisted build loop",
+    "description": "AI is woven into every stage: prompt-driven ideation, Cursor pair programming, Claude for testing scaffolds, and automated release notes. Each tool is calibrated to keep human judgment front-and-center.",
+    "tags": [
+      "Faster iteration cycles",
+      "Higher baseline code quality",
+      "More time for polish"
+    ],
+    "promptLabel": "Prompt snapshot",
+    "promptExample": "Build a SwiftUI view that displays a user's workout history.\n- Use Swift Charts for the graph\n- Support dark mode\n- Keep it accessible (VoiceOver labels)\n- Use @Observable for state\n\nProvide inline comments explaining the charting logic.",
+    "guardrailsLabel": "Guardrails",
+    "guardrailsText": "All AI-generated code ships through reviews, tests, and manual polish. AI handles the grunt work—architecture, UX, and performance stay human-led."
+  }
+}

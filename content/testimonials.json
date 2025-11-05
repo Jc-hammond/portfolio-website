@@ -1,0 +1,27 @@
+{
+  "sectionLabel": "Project Contributions",
+  "sectionHeading": "Key contributions across recent engagements.",
+  "testimonials": [
+    {
+      "name": "CxAlloy Product Team",
+      "title": "Field Operations Platform",
+      "company": "CxAlloy",
+      "avatar": "CX",
+      "quote": "Shipped SwiftUI experiences for the field app, implemented Liquid Glass updates for iOS 18, and architected SQLite-powered offline workflows that keep inspectors productive."
+    },
+    {
+      "name": "Grid Elevated",
+      "title": "IntelliCharge EV Charging",
+      "company": "Grid Elevated",
+      "avatar": "GE",
+      "quote": "Rebuilt the mobile experience with SwiftUI while coordinating Skip support for Android, handled EV hardware integrations, and led app store releases across both platforms."
+    },
+    {
+      "name": "808 Partners",
+      "title": "Muunifi, LBH, Tether",
+      "company": "808 Partners",
+      "avatar": "80",
+      "quote": "Delivered offline-first fintech and commerce apps with React Native, Stripe subscriptions, and resilient caching that kept customers moving even without a network."
+    }
+  ]
+}

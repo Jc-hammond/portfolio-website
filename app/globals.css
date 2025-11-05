@@ -2,7 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap');
 
 * {
   margin: 0;
@@ -20,6 +20,10 @@ body {
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display {
+  font-family: 'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 }
 
 /* Glassmorphism utility */
@@ -45,6 +49,86 @@ body {
 /* Subtle glow utility */
 .subtle-glow {
   box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+}
+
+.gradient-sheen {
+  background: linear-gradient(120deg, rgba(255, 107, 107, 0.35), rgba(246, 201, 69, 0.18));
+}
+
+.ambient-blur {
+  position: absolute;
+  filter: blur(140px);
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.device-shell {
+  border-radius: 32px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.55);
+  background: linear-gradient(160deg, rgba(18, 10, 10, 0.95), rgba(87, 38, 28, 0.95));
+  overflow: hidden;
+}
+
+.device-screen {
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: radial-gradient(circle at 20% 20%, rgba(255, 107, 107, 0.35), transparent 60%), rgba(10, 10, 14, 0.96);
+}
+
+.hero-noise {
+  position: absolute;
+  inset: 0;
+  opacity: 0.12;
+  background-image: url("data:image/svg+xml,%3Csvg width='200' height='200' viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Crect fill='%23000000' width='200' height='200'/%3E%3Cpath d='M0 8h200v1H0zm0 16h200v1H0zm0 16h200v1H0zm0 16h200v1H0z' fill='%23ffffff' fill-opacity='0.04'/%3E%3C/svg%3E");
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+
+.soft-gradient {
+  background: radial-gradient(circle at 20% 20%, rgba(255, 107, 107, 0.28), transparent 65%), radial-gradient(circle at 80% 20%, rgba(246, 201, 69, 0.22), transparent 55%), rgba(5, 5, 10, 0.95);
+}
+
+.progress-track {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.progress-bar {
+  background: linear-gradient(120deg, #ff6b6b, #f6c945);
+}
+
+.gradient-border {
+  position: relative;
+}
+
+.gradient-border::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(120deg, rgba(255, 107, 107, 0.7), rgba(246, 201, 69, 0.45));
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+.timeline-line {
+  background: linear-gradient(90deg, rgba(255, 107, 107, 0), rgba(255, 107, 107, 0.6), rgba(246, 201, 69, 0));
+}
+
+.floating {
+  animation: floating 6s ease-in-out infinite;
+}
+
+@keyframes floating {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
 }
 
 /* Custom scrollbar */
