@@ -19,19 +19,29 @@ const trustLogos = pageContentData.hero.trustLogos;
 // Tech logos for floating cards
 const techLogos = pageContentData.hero.techLogos || [];
 
-// Position mapping for tech logos - Redesigned for atmospheric composition
+// Position mapping for tech logos - Orbital layout around center "IN FLIGHT" card
+// Center card is at: left-1/2, top-[42%]
+// Creating 8 positions in a circle pattern with ~200px radius clearance
 const positionStyles: Record<string, string> = {
-  "main-left": "absolute left-12 bottom-16",
-  "main-right": "absolute right-12 top-16",
-  "floating-top-left": "absolute left-8 top-24",
-  "floating-top-center": "absolute left-1/2 -translate-x-1/2 top-8",
-  "floating-top-right": "absolute right-8 top-32",
-  "floating-mid-left": "absolute left-16 top-1/2 -translate-y-1/2",
-  "floating-mid-right": "absolute right-20 top-[45%]",
-  "floating-bottom-left": "absolute left-20 bottom-32",
-  "floating-bottom-right": "absolute right-16 bottom-24",
-  "floating-center-left": "absolute left-[15%] top-[35%]",
-  "floating-center-right": "absolute right-[15%] top-[60%]",
+  // Top arc (above center card)
+  "orbit-top-left": "absolute left-[20%] top-[8%]",
+  "orbit-top": "absolute left-1/2 -translate-x-1/2 top-[4%]",
+  "orbit-top-right": "absolute right-[20%] top-[8%]",
+
+  // Middle sides (left/right of center card)
+  "orbit-left": "absolute left-[8%] top-[38%]",
+  "orbit-right": "absolute right-[8%] top-[38%]",
+
+  // Bottom arc (below center card)
+  "orbit-bottom-left": "absolute left-[20%] bottom-[8%]",
+  "orbit-bottom": "absolute left-1/2 -translate-x-1/2 bottom-[4%]",
+  "orbit-bottom-right": "absolute right-[20%] bottom-[8%]",
+
+  // Secondary positions for more logos
+  "orbit-upper-left": "absolute left-[12%] top-[20%]",
+  "orbit-upper-right": "absolute right-[12%] top-[20%]",
+  "orbit-lower-left": "absolute left-[12%] bottom-[20%]",
+  "orbit-lower-right": "absolute right-[12%] bottom-[20%]",
 };
 
 // Size mapping for tech logos with padding
@@ -181,11 +191,11 @@ export default function Hero() {
                 transition={{ duration: 0.6, delay: 0.4 }}
                 className="relative h-[520px]"
               >
-                {/* Atmospheric Tech Logo Cards - Layered glassmorphic design */}
+                {/* Atmospheric Tech Logo Cards - Orbital layout around center */}
                 {techLogos.map((tech: any, index: number) => {
                   const layer = tech.layer || "midground";
                   const animationProps = getAnimationProps(layer, index);
-                  const positionClass = positionStyles[tech.position] || positionStyles["floating-top-left"];
+                  const positionClass = positionStyles[tech.position] || positionStyles["orbit-top-left"];
                   const size = sizeClasses[tech.size || "medium"];
 
                   return (

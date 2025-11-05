@@ -482,7 +482,7 @@ export default defineConfig({
                   { type: "image", name: "logo", label: "Logo Image", required: true, description: "Upload a PNG/SVG logo (recommended: 200×200px or larger, transparent background)" },
                   { type: "string", name: "size", label: "Size", options: ["xs", "small", "medium", "large", "xl"], description: "Display size of the logo card" },
                   { type: "string", name: "layer", label: "Visual Layer", required: true, options: ["background", "midground", "foreground"], description: "Background = subtle (35% opacity), Midground = moderate (55%), Foreground = prominent (75%)" },
-                  { type: "string", name: "position", label: "Position", required: true, options: ["main-left", "main-right", "floating-top-left", "floating-top-center", "floating-top-right", "floating-mid-left", "floating-mid-right", "floating-bottom-left", "floating-bottom-right", "floating-center-left", "floating-center-right"], description: "Where to display this logo" },
+                  { type: "string", name: "position", label: "Position", required: true, options: ["orbit-top-left", "orbit-top", "orbit-top-right", "orbit-left", "orbit-right", "orbit-bottom-left", "orbit-bottom", "orbit-bottom-right", "orbit-upper-left", "orbit-upper-right", "orbit-lower-left", "orbit-lower-right"], description: "Orbital position around the center 'IN FLIGHT' card" },
                 ],
               },
             ],

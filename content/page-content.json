@@ -20,42 +20,42 @@
         "logo": "/uploads/logos/Swift.png",
         "size": "large",
         "layer": "foreground",
-        "position": "main-left"
+        "position": "orbit-left"
       },
       {
         "name": "React Native",
         "logo": "/uploads/ReactNative.png",
         "size": "large",
         "layer": "foreground",
-        "position": "main-right"
+        "position": "orbit-right"
       },
       {
         "name": "Supabase",
         "logo": "/uploads/logos/Supabase.jpg",
         "size": "medium",
         "layer": "midground",
-        "position": "floating-top-center"
+        "position": "orbit-top"
       },
       {
         "name": "TypeScript",
         "logo": "/uploads/logos/typescript.svg",
         "size": "small",
         "layer": "background",
-        "position": "floating-top-left"
+        "position": "orbit-upper-left"
       },
       {
         "name": "Expo",
         "logo": "/uploads/logos/Expo.png",
         "size": "small",
         "layer": "background",
-        "position": "floating-bottom-right"
+        "position": "orbit-upper-right"
       },
       {
         "name": "Firebase",
         "logo": "/uploads/logos/Firebase.png",
         "size": "small",
         "layer": "background",
-        "position": "floating-bottom-left"
+        "position": "orbit-lower-left"
       }
     ]
   },
