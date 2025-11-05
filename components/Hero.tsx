@@ -105,20 +105,6 @@ export default function Hero() {
                 ))}
               </motion.div>
             </div>
-
-            {/* Floating "IN FLIGHT" Card */}
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.7 }}
-              className="hidden md:block absolute left-1/2 -translate-x-1/2 top-[50%] -translate-y-1/2 px-6 py-4 rounded-2xl glass-strong border border-white/10 shadow-2xl shadow-black/40 pointer-events-none"
-            >
-              <p className="text-xs uppercase tracking-[0.3em] text-text-tertiary mb-2">
-                {pageContentData.hero.floatingCard.badge}
-              </p>
-              <p className="text-white font-display text-lg">{pageContentData.hero.floatingCard.title}</p>
-              <p className="text-text-secondary text-sm mt-1 whitespace-nowrap">{pageContentData.hero.floatingCard.description}</p>
-            </motion.div>
           </div>
         </div>
       </div>
