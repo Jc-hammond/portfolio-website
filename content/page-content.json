@@ -13,51 +13,7 @@
       "badge": "In Flight",
       "title": "CxAlloy",
       "description": "Delivering iOS 26 features with SwiftUI, UIKit and SQLite."
-    },
-    "techLogos": [
-      {
-        "name": "Swift",
-        "logo": "/uploads/logos/Swift.png",
-        "size": "large",
-        "layer": "foreground",
-        "position": "orbit-left"
-      },
-      {
-        "name": "React Native",
-        "logo": "/uploads/ReactNative.png",
-        "size": "large",
-        "layer": "foreground",
-        "position": "orbit-right"
-      },
-      {
-        "name": "Supabase",
-        "logo": "/uploads/logos/Supabase.jpg",
-        "size": "medium",
-        "layer": "midground",
-        "position": "orbit-top"
-      },
-      {
-        "name": "TypeScript",
-        "logo": "/uploads/logos/typescript.svg",
-        "size": "small",
-        "layer": "background",
-        "position": "orbit-upper-left"
-      },
-      {
-        "name": "Expo",
-        "logo": "/uploads/logos/Expo.png",
-        "size": "small",
-        "layer": "background",
-        "position": "orbit-upper-right"
-      },
-      {
-        "name": "Firebase",
-        "logo": "/uploads/logos/Firebase.png",
-        "size": "small",
-        "layer": "background",
-        "position": "orbit-lower-left"
-      }
-    ]
+    }
   },
   "about": {
     "sectionLabel": "About",

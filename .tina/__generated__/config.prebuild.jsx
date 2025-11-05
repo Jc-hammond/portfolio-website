@@ -459,23 +459,6 @@ var config_default = defineConfig({
                   { type: "string", name: "title", label: "Title" },
                   { type: "string", name: "description", label: "Description", ui: { component: "textarea" } }
                 ]
-              },
-              {
-                type: "object",
-                name: "techLogos",
-                label: "Tech Logos",
-                description: "Floating tech logo cards displayed in the hero section background",
-                list: true,
-                ui: {
-                  itemProps: (item) => ({ label: item?.name || "New Tech Logo" })
-                },
-                fields: [
-                  { type: "string", name: "name", label: "Technology Name", required: true, description: "e.g., Swift, React Native, Claude" },
-                  { type: "image", name: "logo", label: "Logo Image", required: true, description: "Upload a PNG/SVG logo (recommended: 200\xD7200px or larger, transparent background)" },
-                  { type: "string", name: "size", label: "Size", options: ["xs", "small", "medium", "large", "xl"], description: "Display size of the logo card" },
-                  { type: "string", name: "layer", label: "Visual Layer", required: true, options: ["background", "midground", "foreground"], description: "Background = subtle (35% opacity), Midground = moderate (55%), Foreground = prominent (75%)" },
-                  { type: "string", name: "position", label: "Position", required: true, options: ["orbit-top-left", "orbit-top", "orbit-top-right", "orbit-left", "orbit-right", "orbit-bottom-left", "orbit-bottom", "orbit-bottom-right", "orbit-upper-left", "orbit-upper-right", "orbit-lower-left", "orbit-lower-right"], description: "Orbital position around the center 'IN FLIGHT' card" }
-                ]
               }
             ]
           },

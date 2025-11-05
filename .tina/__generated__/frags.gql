@@ -79,14 +79,6 @@ fragment PageContentParts on PageContent {
       title
       description
     }
-    techLogos {
-      __typename
-      name
-      logo
-      size
-      layer
-      position
-    }
   }
   about {
     __typename
