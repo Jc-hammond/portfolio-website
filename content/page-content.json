@@ -1,8 +1,8 @@
 {
   "hero": {
     "badge": "Building a community of app builders",
-    "heading": "I build iOS apps with AI from day one. Faster builds, maintainable code, product-focused thinking.",
-    "subheading": "AI-accelerated iOS development for teams who value speed AND product thinking. SwiftUI, React Native, TestFlight builds in weeks.",
+    "heading": "I ship iOS apps in weeks, not months.",
+    "subheading": "SwiftUI and React Native builds with AI acceleration. Fast, clean, maintainable.",
     "trustLabel": "Trusted By",
     "trustLogos": [
       "CxAlloy",
