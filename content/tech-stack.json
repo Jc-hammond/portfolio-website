@@ -1,7 +1,7 @@
 {
   "sectionLabel": "Toolset",
-  "sectionHeading": "Built on a modern stack tuned for velocity and reliability.",
-  "sectionSubheading": "Systems thinking meets pragmatic implementation. Every tool earns its place by accelerating shipping or guaranteeing stability.",
+  "sectionHeading": "The tools I use",
+  "sectionSubheading": "SwiftUI-first for iOS. React Native for cross-platform. AI tools throughout the process.",
   "categories": [
     {
       "icon": "📱",

@@ -1,6 +1,7 @@
 {
   "sectionLabel": "Methodology",
-  "sectionHeading": "A playbook that blends product strategy, design systems, and AI acceleration.",
+  "sectionHeading": "How I work",
+  "sectionSubheading": "TestFlight builds in days, not months.",
   "steps": [
     {
       "number": "01",
@@ -63,7 +64,7 @@
   "aiWorkflow": {
     "badge": "Signature workflow",
     "heading": "AI-assisted build loop",
-    "description": "AI is woven into every stage: prompt-driven ideation, Cursor pair programming, Claude for testing scaffolds, and automated release notes. Each tool is calibrated to keep human judgment front-and-center.",
+    "description": "I use AI tools to ship faster without cutting corners. You get maintainable SwiftUI architecture and clean handoffs.",
     "tags": [
       "Faster iteration cycles",
       "Higher baseline code quality",

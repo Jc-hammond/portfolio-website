@@ -1,8 +1,8 @@
 {
   "hero": {
-    "badge": "Currently shipping SwiftUI at CxAlloy",
-    "heading": "Product-minded iOS developer building reliable field and consumer apps.",
-    "subheading": "I turn complex requirements into SwiftUI and React Native experiences that feel native, perform well offline, and ship on schedule. From industrial inspections to social media apps.",
+    "badge": "Shipping SwiftUI at CxAlloy",
+    "heading": "I build iOS apps with AI from day one. Faster builds, maintainable SwiftUI architecture, product-focused thinking.",
+    "subheading": "AI-accelerated iOS development for teams who value speed AND product thinking. SwiftUI, React Native, TestFlight builds in weeks.",
     "trustLabel": "Trusted By",
     "trustLogos": [
       "CxAlloy",
@@ -17,19 +17,23 @@
   },
   "about": {
     "sectionLabel": "About",
-    "sectionHeading": "Crafting products where performance, polish, and strategy align.",
+    "sectionHeading": "I build apps that solve real problems.",
     "profile": {
       "title": "iOS Developer",
       "location": "Based in Orem, Utah • Working with teams worldwide"
     },
     "bio": {
-      "paragraph1": "I'm Connor Hammond, a product-minded iOS developer based in Utah and currently shipping field-ready SwiftUI experiences at CxAlloy. I partner with product teams to translate complex requirements into fast, reliable mobile software that feels at home on every device.",
-      "paragraph2": "Before CxAlloy I created cutting-edge AI experiences at HMND Studios, modernized legacy code at MoorVision, re-imagined EV charging workflows for Grid Elevated, and shipped cross-platform fintech and commerce apps with 808 Partners. The common thread: keep the release train moving while raising the quality bar with thoughtful architecture, offline resilience, and refined UI."
+      "paragraph1": "I'm Connor, an iOS developer based in Utah. I work with product teams to turn messy requirements into mobile apps that feel right. Currently shipping field tools at CxAlloy that run offline in industrial environments.",
+      "paragraph2": "I've shipped inspection tools with Core Data sync, cross-platform fintech apps with Stripe integration, and wellness apps live in the App Store. I use AI to move faster, not to think for me. Clean handoffs, maintainable code."
     },
     "operatingPrinciples": {
       "label": "Operating principles",
       "items": [
-        "Lead with empathy for the user and the business outcome. Ship iteratively with strong opinions loosely held. Use AI as leverage, not a shortcut. Obsess over polish and accessibility. Details create trust."
+        "Start with the user problem, not the tech stack",
+        "Ship TestFlight builds early and often",
+        "Use AI to speed up—keep humans in charge",
+        "Sweat the details",
+        "Write code the next person can maintain"
       ]
     },
     "education": {
@@ -65,8 +69,8 @@
   },
   "contact": {
     "sectionLabel": "Contact",
-    "sectionHeading": "Let's build something users can't put down.",
-    "sectionSubheading": "Whether you need a hands-on iOS lead or a partner to ship a critical feature, I'm all ears. Tell me about the outcomes you're chasing.",
+    "sectionHeading": "Work with me",
+    "sectionSubheading": "Available for iOS contract work and app strategy. Book a 15-minute scope call or email to get started.",
     "availabilityStatus": {
       "status": "Available for new opportunities",
       "description": "For fractional iOS work and AI/automation advisory.",
@@ -131,8 +135,8 @@
   "sections": {
     "featuredApps": {
       "label": "Work",
-      "heading": "Product stories with measurable outcomes.",
-      "subheading": "From wellness to fintech, each build pairs thoughtful UX with AI-assisted development to launch faster and delight users."
+      "heading": "Apps I've shipped",
+      "subheading": "Health, fintech, fitness—SwiftUI and React Native apps with real users."
     },
     "careerTimeline": {
       "label": "Trajectory",

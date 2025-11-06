@@ -1,16 +1,16 @@
 {
   "hero": [
     {
-      "label": "Production Apps Shipped",
+      "label": "Apps live in the App Store",
       "value": null,
       "note": "Leave value as null to auto-calculate from total apps count"
     },
     {
-      "label": "Years Building iOS",
+      "label": "Years building",
       "value": "4+"
     },
     {
-      "label": "Cross-Platform Launches",
+      "label": "Cross-platform ships",
       "value": "3"
     }
   ],
@@ -20,16 +20,16 @@
       "value": "5"
     },
     {
-      "label": "Apps shipped to the App Store",
+      "label": "Apps live in the App Store",
       "value": null,
       "note": "Leave value as null to auto-calculate iOS apps count"
     },
     {
-      "label": "Years building mobile software",
+      "label": "Years building mobile",
       "value": "4+"
     },
     {
-      "label": "Cross-platform releases supported",
+      "label": "Cross-platform ships",
       "value": "3"
     }
   ]
