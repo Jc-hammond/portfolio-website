@@ -73,6 +73,6 @@
     "promptLabel": "Prompt snapshot",
     "promptExample": "Build a SwiftUI view that displays a user's workout history.\n- Use Swift Charts for the graph\n- Support dark mode\n- Keep it accessible (VoiceOver labels)\n- Use @Observable for state\n\nProvide inline comments explaining the charting logic.",
     "guardrailsLabel": "Guardrails",
-    "guardrailsText": "All AI-generated code ships through reviews, tests, and manual polish. AI handles the grunt work—architecture, UX, and performance stay human-led."
+    "guardrailsText": "All AI-generated code ships through reviews, tests, and manual polish. AI handles the grunt work. Architecture, UX, and performance stay human-led."
   }
 }

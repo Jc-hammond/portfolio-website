@@ -1,7 +1,7 @@
 {
   "hero": {
-    "badge": "Shipping SwiftUI at CxAlloy",
-    "heading": "I build iOS apps with AI from day one. Faster builds, maintainable SwiftUI architecture, product-focused thinking.",
+    "badge": "Building a community of app builders",
+    "heading": "I build iOS apps with AI from day one. Faster builds, maintainable code, product-focused thinking.",
     "subheading": "AI-accelerated iOS development for teams who value speed AND product thinking. SwiftUI, React Native, TestFlight builds in weeks.",
     "trustLabel": "Trusted By",
     "trustLogos": [
@@ -24,14 +24,14 @@
     },
     "bio": {
       "paragraph1": "I'm Connor, an iOS developer based in Utah. I work with product teams to turn messy requirements into mobile apps that feel right. Currently shipping field tools at CxAlloy that run offline in industrial environments.",
-      "paragraph2": "I've shipped inspection tools with Core Data sync, cross-platform fintech apps with Stripe integration, and wellness apps live in the App Store. I use AI to move faster, not to think for me. Clean handoffs, maintainable code."
+      "paragraph2": "I've shipped inspection tools with SQLite, cross-platform fintech apps with Stripe integration, and wellness apps live in the App Store. I use AI to move faster, not to think for me. Clean handoffs, maintainable code."
     },
     "operatingPrinciples": {
       "label": "Operating principles",
       "items": [
         "Start with the user problem, not the tech stack",
         "Ship TestFlight builds early and often",
-        "Use AI to speed up—keep humans in charge",
+        "Use AI to speed up, keep humans in charge",
         "Sweat the details",
         "Write code the next person can maintain"
       ]
@@ -95,7 +95,7 @@
     ],
     "bottomCard": {
       "heading": "Let's collaborate",
-      "description": "Share a few lines about your product and the outcomes you're targeting—I'll respond with next steps, usually the same day."
+      "description": "Share a few lines about your product and the outcomes you're targeting. I'll respond with next steps, usually the same day."
     }
   },
   "navigation": {
@@ -136,7 +136,7 @@
     "featuredApps": {
       "label": "Work",
       "heading": "Apps I've shipped",
-      "subheading": "Health, fintech, fitness—SwiftUI and React Native apps with real users."
+      "subheading": "Health, fintech, fitness. SwiftUI and React Native apps with real users."
     },
     "careerTimeline": {
       "label": "Trajectory",
