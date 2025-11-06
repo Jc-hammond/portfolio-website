@@ -3,15 +3,7 @@
 import { motion } from "framer-motion";
 import Link from "next/link";
 import pageContentData from "@/content/page-content.json";
-import statsData from "@/content/stats.json";
 import settingsData from "@/content/settings.json";
-import appsData from "@/content/apps.json";
-
-// Calculate smart defaults for stats
-const stats = statsData.hero.map((stat) => ({
-  label: stat.label,
-  value: stat.value || String(appsData.apps.length), // Auto-calculate from apps count if null
-}));
 
 const trustLogos = pageContentData.hero.trustLogos;
 
@@ -75,20 +67,6 @@ export default function Hero() {
                 >
                   {settingsData.cta.secondary}
                 </Link>
-              </motion.div>
-
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.8, delay: 0.5 }}
-                className="mt-12 grid gap-6 sm:grid-cols-3 glass-strong rounded-3xl p-6 border border-white/10 max-w-2xl mx-auto"
-              >
-                {stats.map((stat) => (
-                  <div key={stat.label} className="text-center">
-                    <p className="text-text-tertiary text-xs uppercase tracking-[0.25em] mb-1">{stat.label}</p>
-                    <p className="text-white text-2xl font-display font-semibold">{stat.value}</p>
-                  </div>
-                ))}
               </motion.div>
 
               <motion.div
