@@ -1,16 +1,17 @@
 {
   "sectionLabel": "Toolset",
   "sectionHeading": "The tools I use",
-  "sectionSubheading": "SwiftUI-first for iOS. React Native for cross-platform. AI tools throughout the process.",
+  "sectionSubheading": "Native iOS depth, cross-platform delivery, and practical AI-assisted engineering.",
   "categories": [
     {
       "icon": "📱",
       "title": "Native iOS",
-      "description": "SwiftUI-first with UIKit, SwiftData, and Core Data where they unlock performance or platform parity.",
+      "description": "SwiftUI and UIKit, Swift Concurrency, and offline persistence for mobile apps built to last.",
       "technologies": [
         "Swift",
         "SwiftUI",
         "UIKit",
+        "Swift Concurrency",
         "Core Data",
         "SwiftData",
         "CloudKit",
@@ -20,7 +21,7 @@
     {
       "icon": "🌐",
       "title": "Cross-Platform",
-      "description": "React Native, Skip, and TypeScript to keep iOS and Android launches on the same roadmap.",
+      "description": "Maintain production React Native apps and migrate mobile experiences to SwiftUI for iOS and Skip for Android.",
       "technologies": [
         "React Native",
         "TypeScript",
@@ -30,8 +31,8 @@
     },
     {
       "icon": "🤖",
-      "title": "AI Workflow",
-      "description": "Pair programming and analysis workflows accelerate shipping while keeping code reviews sharp.",
+      "title": "AI-Assisted Engineering",
+      "description": "AI adoption, implementation, and review workflows with coding standards and human ownership.",
       "technologies": [
         "Cursor",
         "Claude",

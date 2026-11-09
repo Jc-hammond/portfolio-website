@@ -106,7 +106,7 @@ export default function About() {
               </div>
             </div>
 
-            <div className="grid md:grid-cols-2 gap-6">
+            <div className="grid gap-6">
               {pageContentData.about.cards.map((card, index) => (
                 <div key={index} className="border border-white/10 rounded-[24px] p-6 glass">
                   <h3 className="text-sm uppercase tracking-[0.3em] text-text-tertiary">{card.title}</h3>

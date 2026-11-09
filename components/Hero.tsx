@@ -65,7 +65,7 @@ export default function Hero() {
                   href="#contact"
                   className="inline-flex items-center justify-center px-8 py-4 rounded-full text-sm font-semibold uppercase tracking-[0.2em] border border-white/15 text-text-secondary hover:border-white/40 transition"
                 >
-                  {settingsData.cta.secondary}
+                  {settingsData.cta.getInTouch}
                 </Link>
               </motion.div>
 

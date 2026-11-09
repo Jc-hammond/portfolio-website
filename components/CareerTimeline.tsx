@@ -4,23 +4,12 @@ import { motion } from "framer-motion";
 import jobsData from "@/content/jobs.json";
 import pageContentData from "@/content/page-content.json";
 
-const parseYearFromLabel = (value: string) => {
-  const match = value?.match(/\d{4}/);
-  if (!match) return Number.MAX_SAFE_INTEGER;
-  return Number.parseInt(match[0], 10);
-};
-
-const originalOrder = new Map(jobsData.jobs.map((job, index) => [job, index]));
-
-const milestones = [...jobsData.jobs].sort((a, b) => {
-  const yearDifference = parseYearFromLabel(a.year) - parseYearFromLabel(b.year);
-  if (yearDifference !== 0) return yearDifference;
-  return (originalOrder.get(a) ?? 0) - (originalOrder.get(b) ?? 0);
-});
+// Keep the editorial order so the current role appears first.
+const milestones = jobsData.jobs;
 
 export default function CareerTimeline() {
   return (
-    <section className="py-32 px-6 lg:px-8">
+    <section id="experience" className="py-32 px-6 lg:px-8 scroll-mt-24">
       <div className="max-w-6xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -36,12 +25,10 @@ export default function CareerTimeline() {
         </motion.div>
 
         <div className="relative">
-          <div className="hidden lg:block absolute top-1/2 w-full h-[2px] timeline-line" />
-
-          <div className="grid gap-10 lg:grid-cols-5">
+          <div className="grid gap-8 md:grid-cols-2 xl:grid-cols-3">
             {milestones.map((milestone, index) => (
               <motion.div
-                key={`${milestone.year}-${milestone.title}`}
+                key={`${milestone.year}-${milestone.org}`}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}

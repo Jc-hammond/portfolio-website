@@ -30,13 +30,14 @@
       ],
       "problem": "TSM members lacked a single space to log commitments, medication, and outcomes while staying accountable to recovery goals.",
       "approach": "Designed a modular SwiftUI architecture with reusable Core Data models and CloudKit sync to protect sensitive health data.",
-      "result": "Launched on the App Store with a polished tracking workflow tailored to the Sinclair community."
+      "result": "Launched on the App Store with a polished tracking workflow tailored to the Sinclair community.",
+      "status": "Released"
     },
     {
       "id": "rose",
       "name": "ROSE",
       "tagline": "Socially-charged strength training platform for competitive lifters.",
-      "summary": "Partnered with the founding team to ship advanced workout logging, community leaderboards, and analytics that keep lifters engaged.",
+      "summary": "Built a beta with the founding team, including advanced workout logging, community leaderboards, and progress analytics.",
       "categories": [
         "Fitness"
       ],
@@ -61,7 +62,8 @@
       ],
       "problem": "Competitive lifters needed an app that balanced advanced programming, community accountability, and actionable analytics.",
       "approach": "Worked with coaches to design modular workout templates, then implemented them with SwiftUI and native charting.",
-      "result": "Delivered a feature-rich beta that felt native on both platforms while maintaining a single Swift-first codebase."
+      "result": "Delivered a feature-rich beta that felt native on both platforms while maintaining a single Swift-first codebase.",
+      "status": "Beta"
     },
     {
       "id": "muunifi",
@@ -86,19 +88,20 @@
         "REST APIs"
       ],
       "highlights": [
-        "Tokenized rewards system that recognizes top contributors.",
+        "Offline-first caching and sync for reliable access between sessions.",
         "Rich strategy library with annotations, filtering, and history.",
         "Stripe-powered subscriptions and payouts with localized pricing."
       ],
       "problem": "Finance creators lacked a trustworthy way to package knowledge, monetize insights, and keep users engaged on the go.",
       "approach": "Designed a clear UX backed by performant React Native screens and implemented resilient offline caching with background sync.",
-      "result": "Published on the App Store and Google Play with a stable offline experience that keeps users productive in low-connectivity moments."
+      "result": "Published on the App Store and Google Play with a stable offline experience that keeps users productive in low-connectivity moments.",
+      "status": "Released"
     },
     {
       "id": "lbh",
       "name": "LBH Skincare",
       "tagline": "Interactive product education for clinical skincare teams.",
-      "summary": "Partnered with LBH to deliver a guided education and ordering companion that helps dermatologists learn, recommend, and purchase confidently.",
+      "summary": "Took LBH Skincare from concept to launch, building a React Native education and ordering companion with MVVM architecture.",
       "categories": [
         "Health"
       ],
@@ -122,7 +125,8 @@
       ],
       "problem": "LBH needed a polished way to educate clinicians on a growing skincare line while making reorders effortless.",
       "approach": "Designed the look and feel in Figma, then implemented with React Native and a component library shared across platforms.",
-      "result": "Delivered a premium, cross-platform experience that mirrors LBH's brand and accelerates education-to-purchase workflows."
+      "result": "Delivered a premium, cross-platform experience that mirrors LBH's brand and accelerates education-to-purchase workflows.",
+      "status": "Released"
     }
   ]
 }

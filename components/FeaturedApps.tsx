@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useState } from "react";
 import appsData from "@/content/apps.json";
 import pageContentData from "@/content/page-content.json";
 
@@ -46,7 +46,7 @@ const createScreenshotPlaceholder = (start: string, end: string) => {
 };
 
 // Map the JSON data and add the image placeholders
-const apps = appsData.apps.map((app: any) => ({
+const apps = appsData.apps.map((app) => ({
   ...app,
   logo: app.logo || createLogoPlaceholder(app.imageColors.start, app.imageColors.end),
   screenshot: app.screenshot || createScreenshotPlaceholder(app.imageColors.start, app.imageColors.end),
@@ -129,7 +129,7 @@ export default function FeaturedApps() {
               key={app.id}
               variants={item}
               whileHover={{ translateY: -6, transition: { duration: 0.2 } }}
-              className="glass-strong rounded-[34px] p-8 md:p-10 transition-all duration-200 group border border-white/10 gradient-border"
+              className="glass-strong rounded-[34px] p-6 sm:p-8 md:p-10 transition-all duration-200 group border border-white/10 gradient-border"
             >
               <div className="space-y-8">
                 {/* Image Section: Logo + Screenshot */}
@@ -168,6 +168,9 @@ export default function FeaturedApps() {
                       {app.categories.join(" • ")} • {app.platform} • {app.focus}
                     </p>
                     <h3 className="text-2xl md:text-3xl font-display text-white mt-2">{app.name}</h3>
+                    <p className="mt-3 inline-flex rounded-full border border-white/15 px-3 py-1 text-xs text-text-secondary">
+                      {app.status}
+                    </p>
                     <p className="text-sm text-text-tertiary uppercase tracking-[0.2em] mt-3">
                       {app.tagline}
                     </p>
@@ -249,7 +252,7 @@ export default function FeaturedApps() {
               </svg>
             </button>
 
-            <div className="p-10 space-y-10">
+            <div className="p-6 sm:p-10 space-y-10">
               <header>
                 <p className="text-xs uppercase tracking-[0.3em] text-accent">
                   {activeCaseStudy.categories.join(" • ")}
@@ -257,6 +260,7 @@ export default function FeaturedApps() {
                 <h3 id={`${activeCaseStudy.id}-title`} className="mt-3 text-3xl font-display text-white">
                   {activeCaseStudy.name}
                 </h3>
+                <p className="mt-3 text-sm text-accent">{activeCaseStudy.status}</p>
                 <p className="mt-3 text-text-secondary leading-relaxed">
                   {activeCaseStudy.summary}
                 </p>

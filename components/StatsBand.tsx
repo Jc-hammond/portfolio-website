@@ -2,13 +2,7 @@
 
 import { motion } from "framer-motion";
 import statsData from "@/content/stats.json";
-import appsData from "@/content/apps.json";
-
-// Calculate smart defaults
-const stats = statsData.statsBand.map((stat) => ({
-  label: stat.label,
-  value: stat.value || String(appsData.apps.length), // Auto-calculate from apps count if null
-}));
+const stats = statsData.statsBand;
 
 export default function StatsBand() {
   return (

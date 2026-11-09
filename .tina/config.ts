@@ -80,6 +80,13 @@ export default defineConfig({
               },
               {
                 type: "string",
+                name: "status",
+                label: "Release Status",
+                required: true,
+                options: ["Released", "Beta", "In development"],
+              },
+              {
+                type: "string",
                 name: "summary",
                 label: "Summary",
                 required: true,
@@ -693,7 +700,7 @@ export default defineConfig({
             },
             fields: [
               { type: "string", name: "label", label: "Label", required: true },
-              { type: "string", name: "value", label: "Value", description: "Leave blank to auto-calculate from apps count" },
+              { type: "string", name: "value", label: "Value", required: true, description: "Use a verified value; project count does not imply released apps" },
               { type: "string", name: "note", label: "Note", description: "Internal note (not displayed)" },
             ],
           },
@@ -708,7 +715,7 @@ export default defineConfig({
             },
             fields: [
               { type: "string", name: "label", label: "Label", required: true },
-              { type: "string", name: "value", label: "Value", description: "Leave blank to auto-calculate from apps count" },
+              { type: "string", name: "value", label: "Value", required: true, description: "Use a verified value; project count does not imply released apps" },
               { type: "string", name: "note", label: "Note", description: "Internal note (not displayed)" },
             ],
           },

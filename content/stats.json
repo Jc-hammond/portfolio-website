@@ -1,36 +1,34 @@
 {
   "hero": [
     {
-      "label": "Apps live in the App Store",
-      "value": null,
-      "note": "Leave value as null to auto-calculate from total apps count"
+      "label": "React Native apps owned at Covr",
+      "value": "2"
     },
     {
-      "label": "Years building",
-      "value": "4+"
+      "label": "IntelliCharge migration shipped",
+      "value": "iOS + Android"
     },
     {
-      "label": "Cross-platform ships",
-      "value": "3"
+      "label": "Mobile feature ownership",
+      "value": "Plan to release"
     }
   ],
   "statsBand": [
     {
-      "label": "Product teams partnered with",
-      "value": "5"
+      "label": "React Native apps owned at Covr",
+      "value": "2"
     },
     {
-      "label": "Apps live in the App Store",
-      "value": null,
-      "note": "Leave value as null to auto-calculate iOS apps count"
+      "label": "IntelliCharge migration shipped",
+      "value": "iOS + Android"
     },
     {
-      "label": "Years building mobile",
-      "value": "4+"
+      "label": "Mobile feature ownership",
+      "value": "Plan to release"
     },
     {
-      "label": "Cross-platform ships",
-      "value": "3"
+      "label": "Engineering workflow",
+      "value": "AI-assisted"
     }
   ]
 }

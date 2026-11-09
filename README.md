@@ -1,6 +1,6 @@
-# Connor Hammond - iOS Developer Portfolio
+# Connor Hammond - Mobile Engineering Portfolio
 
-A modern, dark-themed portfolio website showcasing iOS development work with an emphasis on AI-enhanced workflows. Built with Next.js, TypeScript, and Tailwind CSS.
+A modern, dark-themed portfolio website showcasing native iOS depth, mobile ownership, and AI-assisted engineering. Built with Next.js, TypeScript, and Tailwind CSS.
 
 ## 🎨 Design Philosophy
 
@@ -14,10 +14,11 @@ This portfolio embodies modern web design principles:
 ## ✨ Features
 
 - **Hero Section**: Animated gradient background with clear positioning
-- **Featured Apps**: 4 production apps (Rewire, ROSE, Muunifi, LBH Skincare) with detailed descriptions
+- **Featured Apps**: Rewire, ROSE (beta), Muunifi, and LBH Skincare with release status and case studies
 - **Process Section**: Visual workflow showing AI integration points
 - **Tech Stack**: Comprehensive overview of technologies and tools
 - **About Section**: Personal story and community involvement
+- **Articles**: Markdown index and detail pages, with drafts excluded until explicitly published
 - **Contact Section**: Multiple connection points (Email, LinkedIn, Community)
 - **Dark Mode**: Optimized for dark theme with custom color system
 
@@ -44,6 +45,23 @@ npm run dev
 
 3. **Open browser**:
 Navigate to [http://localhost:3000](http://localhost:3000)
+
+### Checks before review
+
+```bash
+npm run test:articles
+npm run lint
+npm run typecheck
+npm run build
+```
+
+To preview the site without starting the Tina CMS editor:
+
+```bash
+npx next dev --hostname 127.0.0.1 --port 3100
+```
+
+This preview is local only. Publishing is a separate step.
 
 ## 📦 Build & Deployment
 
@@ -106,11 +124,25 @@ colors: {
 ```
 
 ### Update Content:
-- **Apps**: Edit `components/FeaturedApps.tsx`
-- **About**: Edit `components/About.tsx`
-- **Process**: Edit `components/Process.tsx`
-- **Tech Stack**: Edit `components/TechStack.tsx`
-- **Contact**: Edit `components/Contact.tsx`
+Copy is stored in `content/*.json` and editable through Tina CMS:
+- **Apps and release status**: `content/apps.json`
+- **Experience**: `content/jobs.json` (keep the current role first)
+- **Hero, about, contact, and navigation**: `content/page-content.json`
+- **Contribution summaries**: `content/testimonials.json` (author-written, not client quotations)
+- **Engineering facts**: `content/stats.json` (explicit values; app count does not imply releases)
+- **Process and tools**: `content/process.json` and `content/tech-stack.json`
+- **Public contact, links, and resume**: `content/settings.json`
+
+The linked resume is labeled **Resume (2025)** until a newer public PDF is ready.
+The existing public email is retained; changing it is a separate content decision.
+
+### Write Articles:
+
+Use `content/articles/*.md` for article content. Copy the draft template and follow
+[the article authoring guide](content/articles/README.md). The filename becomes
+the URL; only `draft: false` posts appear at `/articles`. The template stays hidden,
+and the public index has an empty state until real writing is ready. This content
+is edited in the repository rather than the existing Tina JSON collections.
 
 ### Update Meta Tags:
 Edit `app/layout.tsx` to change SEO information.
@@ -118,8 +150,8 @@ Edit `app/layout.tsx` to change SEO information.
 ## 🌟 Key Highlights
 
 - **AI-Enhanced Development**: Prominently features modern AI tools (Cursor, Claude, GitHub Copilot)
-- **Production Apps**: Showcases 4 real apps with detailed descriptions
-- **Professional Positioning**: Positioned for employment, freelance, and collaboration
+- **Selected Projects**: Released apps and beta work with explicit status
+- **Professional Positioning**: Native iOS, React Native-to-native migration, and mobile feature ownership
 - **Community Involvement**: Highlights App Launch Club membership
 - **Modern Tech Stack**: Built with cutting-edge technologies
 

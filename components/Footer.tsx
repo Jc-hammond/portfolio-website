@@ -10,7 +10,7 @@ export default function Footer() {
             © {new Date().getFullYear()} {settingsData.brand.name} — {pageContentData.footer.copyrightText}
           </div>
 
-          <div className="flex items-center gap-6 text-sm uppercase tracking-[0.25em]">
+            <div className="flex flex-wrap justify-center items-center gap-x-6 gap-y-3 text-sm uppercase tracking-[0.25em]">
             <a
               href={`mailto:${settingsData.email}`}
               className="text-text-tertiary hover:text-white transition-colors"

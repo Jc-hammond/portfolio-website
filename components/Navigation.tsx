@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import settingsData from "@/content/settings.json";
 import pageContentData from "@/content/page-content.json";
@@ -24,7 +25,12 @@ export default function Navigation() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const navItems = pageContentData.navigation.navItems;
+  const pathname = usePathname();
+  const navItems = pageContentData.navigation.navItems.map((item) => ({
+    ...item,
+    href: item.href.startsWith("#") && pathname !== "/" ? `/${item.href}` : item.href,
+  }));
+  const isActive = (href: string) => href === "/articles" && pathname.startsWith("/articles");
 
   return (
     <>
@@ -46,12 +52,13 @@ export default function Navigation() {
               {settingsData.brand.name}
             </Link>
 
-            <ul className="hidden lg:flex items-center gap-8 text-sm">
+            <ul className="hidden xl:flex items-center gap-8 text-sm">
               {navItems.map((item) => (
                 <li key={item.name}>
                   <Link
                     href={item.href}
-                    className="text-text-tertiary hover:text-white transition-colors duration-150 font-medium tracking-wide"
+                    aria-current={isActive(item.href) ? "page" : undefined}
+                    className={`article-link ${isActive(item.href) ? "text-accent" : "text-text-tertiary"} hover:text-white transition-colors duration-150 font-medium tracking-wide`}
                   >
                     {item.name}
                   </Link>
@@ -59,7 +66,7 @@ export default function Navigation() {
               ))}
             </ul>
 
-            <div className="hidden lg:flex items-center gap-3">
+            <div className="hidden xl:flex items-center gap-3">
               <Link
                 href={settingsData.resumePath}
                 target="_blank"
@@ -78,8 +85,10 @@ export default function Navigation() {
             {/* Mobile menu button */}
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="lg:hidden text-text-primary p-2 rounded-md hover:bg-white/10 transition-colors"
+              className="xl:hidden text-text-primary p-2 rounded-md hover:bg-white/10 transition-colors"
               aria-label="Toggle menu"
+              aria-expanded={mobileMenuOpen}
+              aria-controls="mobile-navigation"
             >
               <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 {mobileMenuOpen ? (
@@ -108,7 +117,8 @@ export default function Navigation() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
             transition={{ duration: 0.2 }}
-            className="fixed top-[72px] left-0 right-0 z-40 glass-strong border-t border-white/10 lg:hidden"
+            id="mobile-navigation"
+            className="fixed top-[88px] left-0 right-0 max-h-[calc(100dvh-88px)] overflow-y-auto z-40 glass-strong border-t border-white/10 xl:hidden"
           >
             <div className="max-w-7xl mx-auto px-6 py-6">
               <ul className="space-y-4">
@@ -116,8 +126,9 @@ export default function Navigation() {
                   <li key={item.name}>
                     <Link
                       href={item.href}
+                      aria-current={isActive(item.href) ? "page" : undefined}
                       onClick={() => setMobileMenuOpen(false)}
-                      className="block text-text-secondary hover:text-text-primary transition-colors duration-150 text-base font-medium py-2"
+                      className={`article-link block ${isActive(item.href) ? "text-accent" : "text-text-secondary"} hover:text-text-primary transition-colors duration-150 text-base font-medium py-2`}
                     >
                       {item.name}
                     </Link>

@@ -1,39 +1,39 @@
 {
   "hero": {
-    "badge": "Building a community of app builders",
-    "heading": "I ship iOS apps in weeks, not months.",
-    "subheading": "SwiftUI and React Native builds with AI acceleration. Fast, clean, maintainable.",
-    "trustLabel": "Trusted By",
+    "badge": "Native iOS • Mobile engineering",
+    "heading": "Thoughtful mobile apps. Owned end to end.",
+    "subheading": "I’m Connor Hammond, a senior software engineer with deep SwiftUI and UIKit experience. I build, modernize, and ship mobile apps—from architecture through release—with AI-assisted engineering.",
+    "trustLabel": "Experience with",
     "trustLogos": [
+      "Covr",
       "CxAlloy",
-      "Grid Elevated",
-      "MoorVision"
+      "Grid Elevated"
     ],
     "floatingCard": {
-      "badge": "In Flight",
-      "title": "CxAlloy",
-      "description": "Delivering iOS 26 features with SwiftUI, UIKit and SQLite."
+      "badge": "Now",
+      "title": "Covr",
+      "description": "Senior Software Engineer. Sole mobile engineer owning two React Native apps."
     }
   },
   "about": {
     "sectionLabel": "About",
-    "sectionHeading": "I build apps that solve real problems.",
+    "sectionHeading": "Built with care. Owned through release.",
     "profile": {
-      "title": "iOS Developer",
+      "title": "Senior Software Engineer",
       "location": "Based in Orem, Utah • Working with teams worldwide"
     },
     "bio": {
-      "paragraph1": "I'm Connor, an iOS developer based in Utah. I work with product teams to turn messy requirements into mobile apps that feel right. Currently shipping field tools at CxAlloy that run offline in industrial environments.",
-      "paragraph2": "I've shipped inspection tools with SQLite, cross-platform fintech apps with Stripe integration, and wellness apps live in the App Store. I use AI to move faster, not to think for me. Clean handoffs, maintainable code."
+      "paragraph1": "I’m Connor, a software engineer based in Utah with a focus on native iOS. At Covr, I’m the sole mobile engineer responsible for two React Native apps and a senior engineer on the frontend team. I own features through release, contribute to architecture planning, and partner with product roadmap owners.",
+      "paragraph2": "My work spans SwiftUI and UIKit, React Native-to-native migrations, and offline persistence with SQLite. I’ve independently rebuilt and shipped IntelliCharge for iOS and Android, modernized legacy iOS code, and built mobile products from concept to launch."
     },
     "operatingPrinciples": {
       "label": "Operating principles",
       "items": [
-        "Start with the user problem, not the tech stack",
-        "Ship TestFlight builds early and often",
-        "Use AI to speed up, keep humans in charge",
-        "Sweat the details",
-        "Write code the next person can maintain"
+        "Start with the user and the product goals",
+        "Make architecture serve the experience",
+        "Use AI with clear standards, review, and tests",
+        "Coordinate across product, frontend, and backend",
+        "Own the details through release and maintenance"
       ]
     },
     "education": {
@@ -53,33 +53,33 @@
     },
     "cards": [
       {
-        "title": "AI & automation",
-        "description": "Through HMND Studios I advise teams on practical AI adoption, running workflow audits, pairing inside Cursor and Claude, and deploying automations with Make.com and n8n that reduce repetitive ops work.",
+        "title": "AI-assisted engineering",
+        "description": "I lead AI adoption across engineering at Covr, including workflows that enforce coding standards. I use AI to support implementation and review while staying accountable for the result.",
         "tags": []
       },
       {
-        "title": "Now",
-        "description": "Full-time at CxAlloy. Available for fractional iOS work and AI apps advisory through HMND Studios.",
+        "title": "Beyond work",
+        "description": "I build personal mobile projects and connect with other app builders through App Launch Club. I enjoy turning an idea into something useful, then refining the details.",
         "tags": [
-          "Fractional",
-          "Advisory"
+          "Mobile apps",
+          "Community"
         ]
       }
     ]
   },
   "contact": {
     "sectionLabel": "Contact",
-    "sectionHeading": "Work with me",
-    "sectionSubheading": "Available for iOS contract work and app strategy. Book a 15-minute scope call or email to get started.",
+    "sectionHeading": "Let’s connect",
+    "sectionSubheading": "Talk mobile engineering, compare notes on AI-assisted development, or share what you’re building.",
     "availabilityStatus": {
-      "status": "Available for new opportunities",
-      "description": "For fractional iOS work and AI/automation advisory.",
-      "responseTime": "Replies within 24 hours."
+      "status": "Based in Orem, Utah",
+      "description": "Native iOS & mobile engineering",
+      "responseTime": "Building with teams and the app community"
     },
     "contactLinks": [
       {
         "name": "Email",
-        "description": "Fastest way to start the conversation. Expect a same-day reply.",
+        "description": "Start a conversation about mobile apps or engineering.",
         "label": "connor@hmndstudios.com"
       },
       {
@@ -94,8 +94,8 @@
       }
     ],
     "bottomCard": {
-      "heading": "Let's collaborate",
-      "description": "Share a few lines about your product and the outcomes you're targeting. I'll respond with next steps, usually the same day."
+      "heading": "Good software starts with a conversation",
+      "description": "I enjoy connecting with people who care about thoughtful apps, maintainable software, and better ways to build."
     }
   },
   "navigation": {
@@ -105,12 +105,20 @@
         "href": "#apps"
       },
       {
+        "name": "Experience",
+        "href": "#experience"
+      },
+      {
         "name": "Process",
         "href": "#process"
       },
       {
         "name": "About",
         "href": "#about"
+      },
+      {
+        "name": "Articles",
+        "href": "/articles"
       },
       {
         "name": "Contact",
@@ -135,15 +143,15 @@
   "sections": {
     "featuredApps": {
       "label": "Work",
-      "heading": "Apps I've shipped",
-      "subheading": "Health, fintech, fitness. SwiftUI and React Native apps with real users."
+      "heading": "Selected mobile projects",
+      "subheading": "Personal projects and team contributions across health, fintech, and fitness. Released apps and beta work are labeled below."
     },
     "careerTimeline": {
-      "label": "Trajectory",
-      "heading": "Built on craft, collaboration, and shipping constantly."
+      "label": "Experience",
+      "heading": "From native foundations to mobile ownership."
     },
     "statsBand": {
-      "label": "By the Numbers"
+      "label": "Engineering focus"
     }
   }
 }

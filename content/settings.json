@@ -1,7 +1,7 @@
 {
   "resumePath": "/uploads/Resume Connor Hammond 2025-2.pdf",
   "email": "connor@hmndstudios.com",
-  "availability": "Available for fractional iOS work and AI and app advisory",
+  "availability": "Senior Software Engineer at Covr",
   "brand": {
     "name": "Connor Hammond",
     "initials": "CH",
@@ -10,9 +10,10 @@
   "social": {
     "linkedinUrl": "https://www.linkedin.com/in/connor-hammond-ios/",
     "communityUrl": "https://www.skool.com/app-launch-club",
-    "calUrl": "https://cal.com/connor-hammond/intro"
+    "calUrl": "https://cal.com/connor-hammond-ai/app-project-call"
   },
   "companyNames": [
+    "Covr",
     "CxAlloy",
     "HMND Studios",
     "MoorVision",
@@ -20,11 +21,11 @@
     "808 Partners"
   ],
   "cta": {
-    "primary": "View Case Studies",
+    "primary": "Explore My Work",
     "secondary": "Book A Call",
-    "contact": "Let's Build Together",
+    "contact": "Let’s Connect",
     "email": "Email Me",
-    "downloadResume": "Download Resume",
+    "downloadResume": "Resume (2025)",
     "getInTouch": "Get In Touch"
   }
 }

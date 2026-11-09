@@ -10,13 +10,13 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Connor Hammond - AI-Enhanced iOS Developer",
-  description: "iOS Developer building production apps with SwiftUI, React Native, and AI-powered workflows. 5+ apps launched on the App Store.",
-  keywords: ["iOS Developer", "SwiftUI", "React Native", "AI Developer", "Mobile Apps", "Connor Hammond"],
+  title: "Connor Hammond | Senior Software Engineer · Native iOS & Mobile",
+  description: "Senior software engineer specializing in native iOS, SwiftUI, UIKit, React Native-to-native migrations, and end-to-end mobile ownership with AI-assisted engineering.",
+  keywords: ["Senior Software Engineer", "iOS Developer", "SwiftUI", "UIKit", "React Native", "AI-Assisted Engineering", "Connor Hammond"],
   authors: [{ name: "Connor Hammond" }],
   openGraph: {
-    title: "Connor Hammond - AI-Enhanced iOS Developer",
-    description: "iOS Developer building production apps with SwiftUI, React Native, and AI-powered workflows.",
+    title: "Connor Hammond | Senior Software Engineer · Native iOS & Mobile",
+    description: "Native iOS depth, React Native-to-native migrations, and mobile ownership from architecture through release.",
     type: "website",
   },
 };

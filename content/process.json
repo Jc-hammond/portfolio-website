@@ -1,12 +1,12 @@
 {
   "sectionLabel": "Methodology",
   "sectionHeading": "How I work",
-  "sectionSubheading": "TestFlight builds in days, not months.",
+  "sectionSubheading": "From product goals to a coordinated release.",
   "steps": [
     {
       "number": "01",
       "title": "Discovery",
-      "description": "Frame the problem, align on outcomes, and map success metrics with stakeholders.",
+      "description": "Partner with product roadmap owners to clarify the problem, scope, and outcomes.",
       "tools": [
         "Figma",
         "Notes",
@@ -27,8 +27,8 @@
     },
     {
       "number": "03",
-      "title": "AI-Accelerated Build",
-      "description": "Ship SwiftUI/React Native features with AI pair programming, guardrails, and reviews.",
+      "title": "AI-Assisted Build",
+      "description": "Build SwiftUI and React Native features with clear coding standards, AI assistance, and review.",
       "tools": [
         "Codex",
         "Claude Code",
@@ -52,7 +52,7 @@
     {
       "number": "05",
       "title": "Launch & Measure",
-      "description": "Ship, monitor, and iterate with retention dashboards and AI-generated insights.",
+      "description": "Coordinate mobile releases with frontend and backend teams, then maintain and refine the experience.",
       "tools": [
         "App Store Connect",
         "RevenueCat/Superwall",
@@ -64,15 +64,15 @@
   "aiWorkflow": {
     "badge": "Signature workflow",
     "heading": "AI-assisted build loop",
-    "description": "I use AI tools to ship faster without cutting corners. You get maintainable SwiftUI architecture and clean handoffs.",
+    "description": "I lead practical AI adoption across engineering: clear context, coding standards, review, and validation. I stay accountable for architecture, implementation, and release.",
     "tags": [
-      "Faster iteration cycles",
-      "Higher baseline code quality",
-      "More time for polish"
+      "Clear context",
+      "Coding standards",
+      "Review & validation"
     ],
     "promptLabel": "Prompt snapshot",
     "promptExample": "Build a SwiftUI view that displays a user's workout history.\n- Use Swift Charts for the graph\n- Support dark mode\n- Keep it accessible (VoiceOver labels)\n- Use @Observable for state\n\nProvide inline comments explaining the charting logic.",
     "guardrailsLabel": "Guardrails",
-    "guardrailsText": "All AI-generated code ships through reviews, tests, and manual polish. AI handles the grunt work. Architecture, UX, and performance stay human-led."
+    "guardrailsText": "I review AI-generated changes against the architecture and coding standards, test the behavior, and refine the user experience before release."
   }
 }

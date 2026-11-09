@@ -10,7 +10,7 @@ export default function Testimonials() {
   return (
     <section className="py-32 px-6 lg:px-8 relative overflow-hidden">
       <div className="absolute inset-0 soft-gradient opacity-70 blur-2xl" />
-      <div className="relative max-w-6xl mx-auto glass-strong border border-white/10 rounded-[34px] px-8 py-12 md:px-16 md:py-16">
+      <div className="relative max-w-6xl mx-auto glass-strong border border-white/10 rounded-[34px] px-6 py-12 sm:px-8 md:px-16 md:py-16">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -30,13 +30,13 @@ export default function Testimonials() {
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.4 }}
-            className="glass border border-white/10 rounded-[28px] p-8 md:p-10"
+            className="min-w-0 glass border border-white/10 rounded-[28px] p-6 sm:p-8 md:p-10"
           >
-            <p className="mt-4 text-lg text-text-secondary leading-relaxed">
+            <p className="text-lg text-text-secondary leading-relaxed">
               {testimonialsData.testimonials[activeIndex].quote}
             </p>
-            <div className="mt-8 flex items-center gap-4">
-              <div className="h-12 w-12 rounded-full bg-accent/30 flex items-center justify-center font-display text-lg text-white">
+            <div className="mt-8 flex flex-col sm:flex-row sm:items-center gap-4">
+              <div className="h-12 w-12 shrink-0 rounded-full bg-accent/30 flex items-center justify-center font-display text-lg text-white">
                 {testimonialsData.testimonials[activeIndex].avatar}
               </div>
               <div>
@@ -48,7 +48,7 @@ export default function Testimonials() {
             </div>
           </motion.div>
 
-          <div className="space-y-4">
+          <div className="min-w-0 space-y-4">
             {testimonialsData.testimonials.map((testimonial, index) => {
               const isActive = index === activeIndex;
               return (
@@ -66,7 +66,7 @@ export default function Testimonials() {
                     {testimonial.company}
                   </span>
                   <p className="mt-2 text-sm text-text-secondary leading-relaxed">
-                    {testimonial.quote}
+                    {testimonial.title}
                   </p>
                 </button>
               );

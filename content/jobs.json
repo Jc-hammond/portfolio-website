@@ -1,34 +1,40 @@
 {
   "jobs": [
     {
-      "year": "2025",
-      "title": "iOS Developer",
-      "org": "CxAlloy",
-      "description": "Shipping SwiftUI field workflows, Liquid Glass visual updates, and SQLite-backed offline support for inspectors."
+      "year": "Jan 2026–Present",
+      "title": "Senior Software Engineer",
+      "org": "Covr",
+      "description": "Sole mobile engineer owning and maintaining two React Native apps, and a senior engineer on the frontend team. Own features through release, contribute to architecture planning, and partner with product roadmap owners. Coordinate mobile releases with frontend and backend teams; lead AI adoption and coding-standard enforcement workflows."
     },
     {
-      "year": "2025–Present",
+      "year": "Jun–Dec 2025",
+      "title": "iOS Developer",
+      "org": "CxAlloy / Trinity",
+      "description": "Built three core SwiftUI and UIKit features supporting new data types. Led iOS 26 compatibility and Liquid Glass updates, and architected and maintained SQLite persistence for offline field workflows."
+    },
+    {
+      "year": "Mar–Jun 2025",
       "title": "AI Advisor & Automations Expert",
       "org": "HMND Studios",
-      "description": "Coaching founders through AI opportunity audits and building Make.com + n8n automations that remove repetitive ops work."
+      "description": "Advised teams on practical AI adoption and built Make.com and n8n automations to reduce repetitive work."
     },
     {
-      "year": "2024",
-      "title": "iOS Developer",
+      "year": "Aug 2024–Mar 2025",
+      "title": "iOS Developer · Part-time",
       "org": "MoorVision (UVision App)",
-      "description": "Migrated legacy UIKit screens to SwiftUI, introduced Swift Concurrency, and integrated Appwrite for auth and realtime sync."
+      "description": "Migrated UIKit and Storyboard screens to SwiftUI and Swift Concurrency. Introduced a modular architecture and reduced build times."
     },
     {
-      "year": "2024",
+      "year": "May–Oct 2024",
       "title": "Mobile App Developer",
       "org": "Grid Elevated",
-      "description": "Delivered IntelliCharge for iOS with SwiftUI and Skip, collaborating across design and hardware to streamline EV charging."
+      "description": "Independently owned the entire IntelliCharge migration from React Native to SwiftUI for iOS and Skip for Android. Shipped both apps, owning implementation through store release."
     },
     {
-      "year": "2021–2023",
+      "year": "Dec 2021–Aug 2023",
       "title": "Mobile Software Engineer",
       "org": "808 Partners",
-      "description": "Led Muunifi, LBH, and Tether releases with React Native, offline-first caching, and Stripe-powered subscriptions."
+      "description": "Built offline-first caching and sync for Muunifi. Took LBH Skincare from concept to launch with React Native and MVVM architecture."
     }
   ]
 }

@@ -78,9 +78,9 @@ export default function Contact() {
           </p>
         </motion.div>
 
-        <div className="flex flex-wrap items-center justify-center gap-4 glass-strong border border-white/10 rounded-full px-6 py-4 mb-12">
+        <div className="flex flex-wrap items-center justify-center gap-4 text-center glass-strong border border-white/10 rounded-[28px] sm:rounded-full px-6 py-4 mb-12">
           <div className="flex items-center gap-3 text-sm text-text-secondary">
-            <span className="h-2.5 w-2.5 rounded-full bg-emerald-400 animate-pulse" />
+            <span className="h-2.5 w-2.5 shrink-0 rounded-full bg-accent" />
             {availability.status}
           </div>
           <div className="hidden sm:block h-4 w-px bg-white/10" />
@@ -116,9 +116,9 @@ export default function Contact() {
               <p className="text-sm text-text-secondary mb-3">{link.description}</p>
 
               <div className="flex items-center gap-2 text-white group-hover:translate-x-1 transition">
-                <span className="text-sm font-semibold uppercase tracking-[0.25em]">{link.label}</span>
+                <span className={`min-w-0 break-words text-sm font-semibold ${link.name === "Email" ? "" : "uppercase tracking-[0.2em]"}`}>{link.label}</span>
                 <svg
-                  className="w-4 h-4"
+                  className="w-4 h-4 shrink-0"
                   fill="none"
                   stroke="currentColor"
                   viewBox="0 0 24 24"
