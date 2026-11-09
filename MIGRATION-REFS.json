@@ -1,0 +1,12 @@
+[
+  {
+    "sha": "01de393d525e930713f1de2948bafd257253fc69",
+    "source": "refs/heads/claude/design-overhaul-beauty-011CUp4KnRxvU9c8qWeS4B3u",
+    "destination": "refs/heads/migration/2026-11-08/debc6236f1f0/branches/claude/design-overhaul-beauty-011CUp4KnRxvU9c8qWeS4B3u"
+  },
+  {
+    "sha": "6d5bcdde73f4406250dda49669b9a2b256d8bb6d",
+    "source": "refs/heads/migration/2026-11-08/working-debc62",
+    "destination": "refs/heads/migration/2026-11-08/debc6236f1f0/branches/migration/2026-11-08/working-debc62"
+  }
+]
