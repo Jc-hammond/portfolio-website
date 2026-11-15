@@ -2,7 +2,7 @@ export const dynamic = "force-static";
 
 const html = `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Zombie Forge Privacy Policy | HMND Studios</title><link rel="canonical" href="https://hmndstudios.com/zombiforge/privacy/"><style>body{margin:0;background:#faf9f6;color:#202023;font:17px/1.7 system-ui,sans-serif}main{max-width:720px;margin:auto;padding:64px 24px}a{color:#62412a}h1{font-size:38px;line-height:1.2}h2{font-size:23px;margin-top:32px}.eyebrow,footer{font-size:14px;color:#656469}footer{margin-top:48px;border-top:1px solid #ddd;padding-top:20px}</style></head>
-<body><main><p class="eyebrow">HMND STUDIOS LLC / ZOMBIFORGE</p><h1>Privacy Policy</h1><p>Last updated: November 13, 2026</p>
+<body><main><p class="eyebrow">HMND STUDIOS LLC / ZOMBIE FORGE</p><h1>Privacy Policy</h1><p>Last updated: November 15, 2026</p>
 <p>This policy describes the Zombie Forge iPhone game and support provided by HMND STUDIOS LLC.</p>
 <h2>Gameplay data stays on your device</h2><p>Zombie Forge stores your saved run, best results, settings, intro status and a cached full-game purchase status locally on your device. The app does not send this gameplay information to HMND Studios. Your device and backup settings may determine whether local app data is included in a device backup.</p>
 <h2>No advertising or tracking</h2><p>The game has no advertising, third-party analytics SDKs, user accounts, social features or tracking. HMND Studios does not collect gameplay data through the app.</p>
