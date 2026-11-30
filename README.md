@@ -1,132 +1,103 @@
+[![CI](https://github.com/Jc-hammond/portfolio-website/actions/workflows/ci.yml/badge.svg)](https://github.com/Jc-hammond/portfolio-website/actions/workflows/ci.yml)
+
 # Connor Hammond - iOS Developer Portfolio
 
-A modern, dark-themed portfolio website showcasing iOS development work with an emphasis on AI-enhanced workflows. Built with Next.js, TypeScript, and Tailwind CSS.
+A dark-themed, single-page portfolio for Connor Hammond, an iOS developer building production apps with SwiftUI, React Native and AI-assisted workflows. The site is built with Next.js (App Router), TypeScript and Tailwind CSS. Its copy lives in JSON files that you can edit through Tina CMS. It is deployed on Netlify.
 
-## 🎨 Design Philosophy
+## What's on the site
 
-This portfolio embodies modern web design principles:
-- **Dark Modern Aesthetic**: Inspired by leading tech companies like Vercel, Linear, and Raycast
-- **Glassmorphism**: Subtle backdrop blur effects and depth
-- **Smooth Animations**: Framer Motion for buttery-smooth interactions
-- **AI-First Positioning**: Highlighting modern development workflows
-- **Responsive Design**: Beautiful on all devices
+The home page (`app/page.tsx`) is made of these sections, in order:
 
-## ✨ Features
+- **Hero**: intro and calls to action
+- **Stats band**: headline metrics
+- **Featured apps**: showcase of shipped apps (currently Rewire, ROSE, Muunifi and LBH Skincare), with problem / approach / result details
+- **Process**: development workflow and methodology
+- **Tech stack**: tools and technologies
+- **About**
+- **Testimonials & contributions**
+- **Career timeline**
+- **Contact** and footer
 
-- **Hero Section**: Animated gradient background with clear positioning
-- **Featured Apps**: 4 production apps (Rewire, ROSE, Muunifi, LBH Skincare) with detailed descriptions
-- **Process Section**: Visual workflow showing AI integration points
-- **Tech Stack**: Comprehensive overview of technologies and tools
-- **About Section**: Personal story and community involvement
-- **Contact Section**: Multiple connection points (Email, LinkedIn, Community)
-- **Dark Mode**: Optimized for dark theme with custom color system
+The site also serves two static support pages for the Zombie Forge iOS game:
 
-## 🚀 Tech Stack
+- `/zombiforge/support`
+- `/zombiforge/privacy`
 
-- **Framework**: Next.js 14 (React)
+These are plain HTML route handlers in `app/zombiforge/`.
+
+## Tech stack
+
+- **Framework**: Next.js 14 (App Router) with React 18
 - **Language**: TypeScript
-- **Styling**: Tailwind CSS
-- **Animations**: Framer Motion
-- **Theme**: next-themes for dark mode support
-- **Deployment**: Netlify
+- **Styling**: Tailwind CSS (custom colors in `tailwind.config.ts`)
+- **Animation**: Framer Motion
+- **Theming**: next-themes (dark by default)
+- **Content**: Tina CMS, backed by JSON files in `content/`
+- **Hosting**: Netlify (`@netlify/plugin-nextjs`)
 
-## 🛠️ Local Development
+## Content editing
 
-1. **Install dependencies**:
+All section copy and data live in `content/*.json`. Components import these files directly:
+
+| File | Used for |
+| --- | --- |
+| `content/apps.json` | Featured apps |
+| `content/jobs.json` | Career timeline |
+| `content/page-content.json` | Section headings and copy |
+| `content/settings.json` | Site-wide settings (name, links, etc.) |
+| `content/stats.json` | Stats band |
+| `content/process.json` | Process section |
+| `content/tech-stack.json` | Tech stack |
+| `content/testimonials.json` | Testimonials & contributions |
+
+The Tina schema is defined in `.tina/config.ts`. You can edit the JSON by hand, or through the Tina admin UI. To use the admin UI, run `npm run dev` and open `/admin/index.html`. Uploaded media goes in `public/uploads/`.
+
+Tina Cloud credentials (`NEXT_PUBLIC_TINA_CLIENT_ID`, `TINA_TOKEN`) are read from environment variables. You don't need them for local development.
+
+## Local development
+
+You need Node.js 22 (see `.nvmrc`).
+
 ```bash
-npm install
+npm ci          # install dependencies from the lockfile
+npm run dev     # start Tina CMS + Next.js dev server at http://localhost:3000
 ```
 
-2. **Run development server**:
+Other scripts:
+
 ```bash
-npm run dev
+npm run build            # production build (next build)
+npm run build:with-tina  # build the Tina admin locally, then next build
+npm run start            # serve the production build
 ```
 
-3. **Open browser**:
-Navigate to [http://localhost:3000](http://localhost:3000)
+## Deployment
 
-## 📦 Build & Deployment
+The site deploys on Netlify using `netlify.toml`:
 
-### Build for production:
-```bash
-npm run build
-```
+- Build command: `npm run build`
+- Publish directory: `.next`
+- Plugin: `@netlify/plugin-nextjs`
 
-### Deploy to Netlify:
+## Continuous integration
 
-This project is configured for Netlify deployment with the `@netlify/plugin-nextjs` plugin.
+`.github/workflows/ci.yml` runs on pushes to the default branch and on pull requests. It installs dependencies with `npm ci`, then runs a TypeScript type check (`tsc --noEmit`) and `npm run build`.
 
-**Option 1: Netlify UI**
-1. Push your code to GitHub
-2. Connect repository to Netlify
-3. Netlify will auto-detect Next.js and deploy
-
-**Option 2: Netlify CLI**
-```bash
-npm install -g netlify-cli
-netlify login
-netlify deploy --prod
-```
-
-## 📁 Project Structure
+## Project structure
 
 ```
-portfolio-website/
-├── app/
-│   ├── layout.tsx          # Root layout with theme provider
-│   ├── page.tsx            # Main page component
-│   └── globals.css         # Global styles and utilities
-├── components/
-│   ├── Navigation.tsx      # Sticky navigation bar
-│   ├── Hero.tsx            # Hero section with animations
-│   ├── FeaturedApps.tsx    # App showcase grid
-│   ├── Process.tsx         # Development workflow
-│   ├── TechStack.tsx       # Technologies & tools
-│   ├── About.tsx           # About section
-│   ├── Contact.tsx         # Contact section
-│   ├── Footer.tsx          # Footer component
-│   └── ThemeProvider.tsx   # Dark mode provider
-├── public/                 # Static assets
-├── netlify.toml           # Netlify configuration
-├── tailwind.config.ts     # Tailwind configuration
-├── next.config.js         # Next.js configuration
-└── package.json           # Dependencies
+app/
+  layout.tsx            root layout, metadata, theme provider
+  page.tsx              home page composed of section components
+  globals.css           global styles
+  zombiforge/           static support and privacy pages
+components/             one component per page section
+content/                JSON content edited via Tina CMS
+.tina/                  Tina CMS schema and generated client
+public/uploads/         images and resume
+netlify.toml            Netlify build config
 ```
 
-## 🎨 Customization
+## License
 
-### Update Colors:
-Edit `tailwind.config.ts` to change the color scheme:
-```typescript
-colors: {
-  'accent-purple': '#7c3aed',  // Primary accent
-  'accent-blue': '#3b82f6',    // Secondary accent
-  // ... more colors
-}
-```
-
-### Update Content:
-- **Apps**: Edit `components/FeaturedApps.tsx`
-- **About**: Edit `components/About.tsx`
-- **Process**: Edit `components/Process.tsx`
-- **Tech Stack**: Edit `components/TechStack.tsx`
-- **Contact**: Edit `components/Contact.tsx`
-
-### Update Meta Tags:
-Edit `app/layout.tsx` to change SEO information.
-
-## 🌟 Key Highlights
-
-- **AI-Enhanced Development**: Prominently features modern AI tools (Cursor, Claude, GitHub Copilot)
-- **Production Apps**: Showcases 4 real apps with detailed descriptions
-- **Professional Positioning**: Positioned for employment, freelance, and collaboration
-- **Community Involvement**: Highlights App Launch Club membership
-- **Modern Tech Stack**: Built with cutting-edge technologies
-
-## 📄 License
-
-© 2025 Connor Hammond. All rights reserved.
-
----
-
-**Built with modern web technologies and a focus on performance, design, and user experience.**
+The code is source-available for reference only. All rights reserved. See [LICENSE](LICENSE).
