@@ -47,3 +47,4 @@ output/
 HANDOFF.md
 PORTING_NOTES.md
 MIGRATION*.md
+/public/__hmnd_release.json

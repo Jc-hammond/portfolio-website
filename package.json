@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "tinacms dev -c \"next dev\"",
+    "prebuild": "node scripts/published-commit.mjs",
     "build": "next build",
     "build:with-tina": "tinacms build --local && next build",
     "start": "next start",
