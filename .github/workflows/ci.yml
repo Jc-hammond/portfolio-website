@@ -19,6 +19,9 @@ jobs:
       - name: Install dependencies
         run: npm ci --prefer-offline
 
+      - name: Test production reporting
+        run: node --test scripts/portfolio-report.test.mjs
+
       - name: Type check
         run: npx tsc --noEmit
 

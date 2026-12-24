@@ -101,3 +101,13 @@ netlify.toml            Netlify build config
 ## License
 
 The code is source-available for reference only. All rights reserved. See [LICENSE](LICENSE).
+
+## Production release reports
+
+The optional [Netlify event handler](https://docs.netlify.com/build/functions/trigger-on-events/) requests a release report only after a Git deployment from the production branch has been published. Keep its branch filter aligned with the CI build branch when renaming the default branch.
+
+Enable it only after the studio reporting workflow accepts the `site` and `commit` inputs on `main`. Set `HMND_REPORT_DISPATCH_TOKEN` in Netlify as a production-only Functions secret with Actions write access limited to the studio reporting repository. Leave it unset for previews and local builds. Without a token the handler does nothing.
+
+On the next production deploy, check the function logs and confirm the studio report verified the live `/__hmnd_release.json` commit. A dispatch alone is never release proof. If dispatch fails, check the studio reconciliation run. Remove the secret to stop notifications without interrupting publication.
+
+Run `node --test scripts/portfolio-report.test.mjs` to check the event filters and request using fixtures without contacting GitHub.
